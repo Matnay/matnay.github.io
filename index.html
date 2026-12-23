@@ -18,6 +18,7 @@
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
 
     <script src="js/theme.js"></script>
+    <script src="js/visitor-globe.js" defer></script>
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
@@ -903,6 +904,17 @@
                 </td>
             </tr>
 
+            <tr>
+                <td>
+                    <hr class="soft">
+                    <div style="padding:1px 6px">
+                        <heading>Visitors</heading>
+                    </div>
+                    <div id="visitor-globe" class="visitor-globe" data-src="data/visitors.json"
+                        role="img" aria-label="3D globe showing the cities this website has been visited from"></div>
+                    <p id="visitor-globe-caption" class="visitor-globe-caption">Loading visitor globe&hellip;</p>
+                </td>
+            </tr>
             <tr>
                 <td>
                     <br>

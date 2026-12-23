@@ -1,0 +1,58 @@
+name: Update visitor globe
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitor-globe
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install GA client
+        run: pip install "google-analytics-data==0.23.3"
+
+      - name: Write service-account key
+        env:
+          GA_CREDENTIALS: ${{ secrets.GA_CREDENTIALS }}
+        run: |
+          if [ -z "$GA_CREDENTIALS" ]; then
+            echo "::error::Add the GA_CREDENTIALS repository secret (service-account JSON key)."
+            exit 1
+          fi
+          printf '%s' "$GA_CREDENTIALS" > "$RUNNER_TEMP/ga-key.json"
+
+      - name: Export visitor locations
+        env:
+          GA_PROPERTY_ID: ${{ vars.GA_PROPERTY_ID }}
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/ga-key.json
+        run: python scripts/update_visitors.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data/visitors.json; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/visitors.json
+          git commit -m "Update visitor globe data"
+          git push
+
+      - name: Remove key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/ga-key.json"
