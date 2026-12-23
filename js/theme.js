@@ -1,16 +1,17 @@
-// Dark mode: follows the OS setting until the visitor picks a theme with the toggle.
+// Dark mode is the default; the toggle switches to light and the choice is remembered.
 // Loaded in <head> (not deferred) so the theme is applied before first paint.
 (function () {
   var KEY = 'theme';
+  var DEFAULT_THEME = 'dark';
   var root = document.documentElement;
-  var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 
   function stored() {
     try { return localStorage.getItem(KEY); } catch (e) { return null; }
   }
 
   function current() {
-    return stored() || (media && media.matches ? 'dark' : 'light');
+    var theme = stored();
+    return theme === 'light' || theme === 'dark' ? theme : DEFAULT_THEME;
   }
 
   function apply(theme) {
@@ -25,12 +26,6 @@
   }
 
   apply(current());
-
-  if (media) {
-    var onChange = function () { if (!stored()) apply(current()); };
-    if (media.addEventListener) media.addEventListener('change', onChange);
-    else if (media.addListener) media.addListener(onChange);
-  }
 
   document.addEventListener('DOMContentLoaded', function () {
     var btn = document.createElement('button');
