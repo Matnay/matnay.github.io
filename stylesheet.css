@@ -129,3 +129,95 @@ name {
 span.highlight {
   background-color: #ffffd0;
 }
+
+/* ---------- Dark mode ---------- */
+/* Theme is set on <html data-theme="..."> by js/theme.js (system preference by default). */
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background-color: #16181c !important;
+  color: #d4d4d8;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] h5,
+html[data-theme="dark"] name,
+html[data-theme="dark"] heading,
+html[data-theme="dark"] papertitle,
+html[data-theme="dark"] strong,
+html[data-theme="dark"] b {
+  color: #f4f4f5;
+}
+
+html[data-theme="dark"] papertitle[style*="gray"] {
+  color: #a1a1aa !important;
+}
+
+html[data-theme="dark"] a {
+  color: #6cb4ff;
+}
+
+html[data-theme="dark"] a:hover,
+html[data-theme="dark"] a:focus {
+  color: #f5a54a;
+}
+
+html[data-theme="dark"] p[style*="color:blue"] {
+  color: #6cb4ff !important;
+}
+
+html[data-theme="dark"] hr {
+  border-top-color: #33363d;
+}
+
+html[data-theme="dark"] table[border="1"],
+html[data-theme="dark"] table[border="1"] td,
+html[data-theme="dark"] table[border="1"] th {
+  border-color: #3f434b;
+}
+
+/* Logos and thumbnails often have transparent or dark artwork: give them a soft light backing. */
+html[data-theme="dark"] .one img {
+  background-color: #f4f4f5;
+  border-radius: 4px;
+}
+
+/* ---------- Theme toggle ---------- */
+.theme-toggle {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 1000;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid #d4d4d8;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #27272a;
+  font-size: 18px;
+  line-height: 34px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.theme-toggle:hover {
+  border-color: #a1a1aa;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid #1772d0;
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"] .theme-toggle {
+  background: #27292f;
+  border-color: #3f434b;
+  color: #f4f4f5;
+}
