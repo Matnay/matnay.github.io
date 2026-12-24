@@ -17,6 +17,7 @@
     <link rel="stylesheet" type="text/css" href="../stylesheet.css">
 
     <script src="../js/theme.js"></script>
+    <script src="../js/copy-code.js" defer></script>
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
@@ -30,7 +31,7 @@
 
 <body class="bg_colour">
     <table border=0 class="bg_colour"
-        style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+        style="table-layout:fixed;width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tbody>
             <tr style="padding:0px">
                 <td style="padding:0px">
@@ -71,138 +72,151 @@
                     </table>
 
                     <h4>Setting up your environment and installing tensorflow a.k.a the need for military level
-                        precision in resolving dependency conflicts</h4><br>
-                    <h4><b>Install TensorFlow and Object Detection API on your x86 Linux PC</b></h4>
-                    pip install --ignore-installed --upgrade tensorflow==2.7.0<br>
-                    python -c "import tensorflow as tf;print(tf.reduce_sum(tf.random.normal([1000, 1000]))<br><br>
+                        precision in resolving dependency conflicts</h4>
 
-                    <b>Setup Folder Structure</b><br>
-                    mkdir TensorFlow<br>
-                    cd TensorFlow<br><br>
+                    <div class="setup-guide">
+                        <h4><b>Install TensorFlow and Object Detection API on your x86 Linux PC</b></h4>
+                        <pre class="code-block"><code>pip install --ignore-installed --upgrade tensorflow==2.7.0
+python -c "import tensorflow as tf; print(tf.reduce_sum(tf.random.normal([1000, 1000])))"</code></pre>
 
-                    <b>Clone and Install the Object Detection API</b><br>
-                    <a href="https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/">Source</a><br>
-                    git clone https://github.com/tensorflow/models<br>
-                    cd TensorFlow/models/research<br><br>
+                        <h5>Set up the folder structure</h5>
+                        <pre class="code-block"><code>mkdir TensorFlow
+cd TensorFlow</code></pre>
 
-                    <a
-                        href="https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/install.html#protobuf-installation-compilation">Install
-                        ProtoBuf</a><br>
-                    protoc object_detection/protos/*.proto --python_out=.<br><br>
-                    git clone https://github.com/cocodataset/cocoapi.git<br>
-                    cd cocoapi/PythonAPI<br>
-                    conda install cython<br>
-                    make<br>
-                    cp -r pycocotools <PATH_TO_TF>/TensorFlow/models/research/<br>
+                        <h5>Clone and install the Object Detection API
+                            <a href="https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/">[Source]</a></h5>
+                        <pre class="code-block"><code>git clone https://github.com/tensorflow/models
+cd TensorFlow/models/research</code></pre>
 
-                        cd TensorFlow/models/research/<br>
-                        cp object_detection/packages/tf2/setup.py .<br>
-                        python -m pip install --use-feature=2020-resolver .<br>
+                        <h5><a
+                                href="https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/install.html#protobuf-installation-compilation">Install
+                                ProtoBuf</a> and compile the protos</h5>
+                        <pre class="code-block"><code>protoc object_detection/protos/*.proto --python_out=.</code></pre>
 
-                        python object_detection/builders/model_builder_tf2_test.py<br><br>
+                        <h5>Install the COCO API</h5>
+                        <pre class="code-block"><code>git clone https://github.com/cocodataset/cocoapi.git
+cd cocoapi/PythonAPI
+conda install cython
+make
+cp -r pycocotools &lt;PATH_TO_TF&gt;/TensorFlow/models/research/</code></pre>
 
-                        <b>Alternatively:</b><br>
+                        <h5>Install the Object Detection API and run its tests</h5>
+                        <pre class="code-block"><code>cd TensorFlow/models/research/
+cp object_detection/packages/tf2/setup.py .
+python -m pip install --use-feature=2020-resolver .
+python object_detection/builders/model_builder_tf2_test.py</code></pre>
 
-                        <a href="https://docs.anaconda.com/anaconda/install/linux/">Install Anaconda</a><br>
-                        conda create -n tensorflow pip python=3.9<br>
-                        conda activate tensorflow<br>
+                        <h5>Alternatively: use Anaconda
+                            <a href="https://docs.anaconda.com/anaconda/install/linux/">[Install Anaconda]</a></h5>
+                        <pre class="code-block"><code>conda create -n tensorflow pip python=3.9
+conda activate tensorflow</code></pre>
+                        <p>The spec file used to create an identical environment can be found
+                            <a href="../data/GSoC/spec-file.txt">here</a>.</p>
 
-                        The spec file used to create an identical environment can be found <a
-                            href="../data/GSoC/spec-file.txt">here</a>.<br>
-                        <b>To use the spec file to create an identical environment on the same machine or another
-                            machine:</b><br>
-                        conda create --name myenv --file spec-file.txt<br><br>
-                        <b>To use the spec file to install its listed packages into an existing environment:</b><br>
-                        conda install --name myenv --file spec-file.txt<br><br>
-                        <b>Training the Model and Inferencing</b><br>
+                        <p>To use the spec file to create an identical environment on the same machine or another
+                            machine:</p>
+                        <pre class="code-block"><code>conda create --name myenv --file spec-file.txt</code></pre>
+                        <p>To use the spec file to install its listed packages into an existing environment:</p>
+                        <pre class="code-block"><code>conda install --name myenv --file spec-file.txt</code></pre>
 
-                        <b>Convert xml into csv</b><br>
-                        python xml_to_csv.py xml images/ annotations/train_labels.csv<br>
-                        python xml_to_csv.py xml test_images/ annotations/test_labels.csv<br>
-                        <br>
-                        <b>Generate .record files</b><br>
-                        python generate_tfrecord.py -x images/ -l annotations/label_map.pbtxt -o
-                        annotations/train.record<br>
-                        python generate_tfrecord.py -x test_images/ -l annotations/label_map.pbtxt -o
-                        annotations/test.record<br><br>
+                        <h4><b>Training the Model and Inferencing</b></h4>
 
-                        <b>Download model extract and give path in pipeline.config</b><br>
-                        <b>Make an empty folder where trained model checkpoints will be stored</b><br>
-                        <b>Give these folder and pipeline config paths in the command below</b><br><br>
+                        <h5>Convert the XML annotations to CSV</h5>
+                        <pre class="code-block"><code>python xml_to_csv.py xml images/ annotations/train_labels.csv
+python xml_to_csv.py xml test_images/ annotations/test_labels.csv</code></pre>
 
-                        <b>Train your model</b><br>
-                        python model_main_tf2.py --model_dir=models/efficientdet_d0_coco17_tpu-32
-                        --pipeline_config_path=/home/pranay.mathur/TensorFlow/workspace/eff_det/models/efficientdet_d0_coco17_tpu-32/pipeline.config<br>
-                        <br>
-                        <b>Export your Model</b><br>
-                        python exporter_main_v2.py --input_type image_tensor --pipeline_config_path
-                        models/efficientdet_d0_coco17_tpu-32/pipeline.config --trained_checkpoint_dir
-                        models/efficientdet_d0_coco17_tpu-32/ --output_directory final_model/<br>
-                        <br>
-                        <b>Perform Inferencing</b><br>
-                        python video_inference.py --model final_model --labels annotations/label_map.pbtxt<br><br><br><br>
+                        <h5>Generate the .record files</h5>
+                        <pre class="code-block"><code>python generate_tfrecord.py -x images/ -l annotations/label_map.pbtxt \
+    -o annotations/train.record
+python generate_tfrecord.py -x test_images/ -l annotations/label_map.pbtxt \
+    -o annotations/test.record</code></pre>
+
+                        <h5>Prepare the model</h5>
+                        <ol>
+                            <li>Download and extract the model, and give its path in <code>pipeline.config</code>.</li>
+                            <li>Make an empty folder where trained model checkpoints will be stored.</li>
+                            <li>Give these folder and pipeline config paths in the command below.</li>
+                        </ol>
+
+                        <h5>Train your model</h5>
+                        <pre class="code-block"><code>python model_main_tf2.py \
+    --model_dir=models/efficientdet_d0_coco17_tpu-32 \
+    --pipeline_config_path=/home/pranay.mathur/TensorFlow/workspace/eff_det/models/efficientdet_d0_coco17_tpu-32/pipeline.config</code></pre>
+
+                        <h5>Export your model</h5>
+                        <pre class="code-block"><code>python exporter_main_v2.py \
+    --input_type image_tensor \
+    --pipeline_config_path models/efficientdet_d0_coco17_tpu-32/pipeline.config \
+    --trained_checkpoint_dir models/efficientdet_d0_coco17_tpu-32/ \
+    --output_directory final_model/</code></pre>
+
+                        <h5>Perform inference</h5>
+                        <pre class="code-block"><code>python video_inference.py --model final_model --labels annotations/label_map.pbtxt</code></pre>
 
                         <hr class="soft">
 
-                        <h4><b>Setting up your Raspberry Pi 4 - Raspberry Pi OS Buster aarch64 </b></h4>
-                        <a
-                            href="https://github.com/tensorflow/examples/blob/master/lite/examples/object_detection/raspberry_pi/README.md">Source</a><br>
-                        <br>
-                        <b>Setup and Installation</b><br><br>
+                        <h4><b>Setting up your Raspberry Pi 4 - Raspberry Pi OS Buster aarch64</b>
+                            <a
+                                href="https://github.com/tensorflow/examples/blob/master/lite/examples/object_detection/raspberry_pi/README.md">[Source]</a>
+                        </h4>
 
-                        <b>Create a virtual python3 environment</b><br>
-                        source tflite/bin/activate<br>
-                        python -m venv tflite<br>
-                        pip install gdown<br>
-                        sudo apt-get install libportaudio2<br><br>
+                        <h5>Create a virtual Python 3 environment</h5>
+                        <pre class="code-block"><code>python -m venv tflite
+source tflite/bin/activate
+pip install gdown
+sudo apt-get install libportaudio2</code></pre>
 
+                        <h5>Install TensorFlow Lite for Python</h5>
+                        <pre class="code-block"><code>python3 -m pip install tflite-runtime</code></pre>
 
-                        <b>Install TensorFlow Lite for Python</b><br>
-                        python3 -m pip install tflite-runtime<br><br>
+                        <h5>Clone the TensorFlow examples repository</h5>
+                        <pre class="code-block"><code>git clone https://github.com/tensorflow/examples --depth 1
+cd examples/lite/examples/object_detection/raspberry_pi</code></pre>
 
-                        <b>Clone the Tensorflow examples repository and install tflite</b><br>
-                        git clone https://github.com/tensorflow/examples --depth 1<br>
-                        cd examples/lite/examples/object_detection/raspberry_pi<br><br>
+                        <h5>Install the required dependencies and download the TFLite models</h5>
+                        <pre class="code-block"><code>sh setup.sh</code></pre>
 
-                        <b>The script install the required dependencies and download the TFLite models.</b><br>
-                        sh setup.sh<br><br>
+                        <h4><b>Perform inference on the Raspberry Pi 4</b></h4>
 
-                        <b>Perform inference on the Raspberry Pi 4</b><br>
-                        <b>Download the test video</b><br>
-                        gdown 1O8sTOCbTI0bmJTaZhbOr40dgPJSWVNYz<br><br>
+                        <h5>Download the test video</h5>
+                        <pre class="code-block"><code>gdown 1O8sTOCbTI0bmJTaZhbOr40dgPJSWVNYz</code></pre>
 
-                        <b>Download the quantized model</b><br>
-                        gdown 1-3ZxeGXyJhshmpE7Vrc8jxo_zkE0GKCB<br>
-                        <b>To test on our output video replace line 44 with:</b><br>
-                        cap = cv2.VideoCapture("output.avi")<br><br>
+                        <h5>Download the quantized model</h5>
+                        <pre class="code-block"><code>gdown 1-3ZxeGXyJhshmpE7Vrc8jxo_zkE0GKCB</code></pre>
+                        <p>To test on our output video, replace line 44 of <code>detect.py</code> with:</p>
+                        <pre class="code-block"><code>cap = cv2.VideoCapture("output.avi")</code></pre>
 
-                        <b>Perform inference</b><br>
-                        python3 detect.py --model cone_detection.tflite<br><br>
+                        <h5>Perform inference</h5>
+                        <pre class="code-block"><code>python3 detect.py --model cone_detection.tflite</code></pre>
 
-                        <b>Perform inference with EdgeTPU</b><br>
-                        **The following 4 commands are not necessary of you only want to run a pre-trained model**<br>
-                        curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -<br>
-                        echo "deb https://packages.cloud.google.com/apt coral-edgetpu-stable main" | sudo tee
-                        /etc/apt/sources.list.d/coral-edgetpu.list<br>
-                        sudo apt-get update<br>
-                        sudo apt-get install edgetpu-compiler<br><br>
-                        
-                        <b>Install PyCoral</b><br>
-                        python3 -m pip install --extra-index-url https://google-coral.github.io/py-repo/ pycoral~=2.0<br>
-                        git clone https://github.com/google-coral/pycoral<br>
-                        cd pycoral/examples/<br><br>
-                        
-                        <b>Run Example</b><br>
-                        python3 detect_image.py \<br>
-                        --model cone_detection_edgetpu.tflite \<br>
-                        --labels cone_labels.txt \<br>
-                        --input image.jpg \<br>
-                        --output result.jpg<br>
-                        
-                        <b>Perform Inference on the Video or Live feed</b><br>
-                        python3 detect.py --model cone_detection.tflite --enableEdgeTPU<br>
-                        <hr class="soft">
+                        <h4><b>Perform inference with the EdgeTPU</b></h4>
+                        <p><i>The following 4 commands install the EdgeTPU compiler. They are not necessary if you only
+                            want to run a pre-trained model.</i></p>
+                        <pre class="code-block"><code>curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+echo "deb https://packages.cloud.google.com/apt coral-edgetpu-stable main" \
+    | sudo tee /etc/apt/sources.list.d/coral-edgetpu.list
+sudo apt-get update
+sudo apt-get install edgetpu-compiler</code></pre>
 
+                        <h5>Install PyCoral</h5>
+                        <pre class="code-block"><code>python3 -m pip install --extra-index-url https://google-coral.github.io/py-repo/ \
+    pycoral~=2.0
+git clone https://github.com/google-coral/pycoral
+cd pycoral/examples/</code></pre>
+
+                        <h5>Run the example</h5>
+                        <pre class="code-block"><code>python3 detect_image.py \
+    --model cone_detection_edgetpu.tflite \
+    --labels cone_labels.txt \
+    --input image.jpg \
+    --output result.jpg</code></pre>
+
+                        <h5>Perform inference on the video or live feed</h5>
+                        <pre class="code-block"><code>python3 detect.py --model cone_detection.tflite --enableEdgeTPU</code></pre>
+                    </div>
+                    <hr class="soft">
+                </td>
+            </tr>
 
             <tr>
                 <td>
