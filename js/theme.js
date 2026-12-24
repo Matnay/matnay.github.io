@@ -1,8 +1,8 @@
-// Dark mode is the default; the toggle switches to light and the choice is remembered.
+// Light mode is the default; the toggle switches to dark and the choice is remembered.
 // Loaded in <head> (not deferred) so the theme is applied before first paint.
 (function () {
   var KEY = 'theme';
-  var DEFAULT_THEME = 'dark';
+  var DEFAULT_THEME = 'light';
   var root = document.documentElement;
 
   function stored() {
