@@ -1,7 +1,3376 @@
 {
- "updated": null,
- "total_visits": 0,
- "countries": 0,
- "unplaced_visits": 0,
- "points": []
+ "updated": "2026-12-24",
+ "since": "2015-08-14",
+ "total_visits": 5006,
+ "countries": 64,
+ "unplaced_visits": 1583,
+ "points": [
+  {
+   "city": "Atlanta",
+   "country": "United States",
+   "lat": 33.749,
+   "lng": -84.388,
+   "visits": 502
+  },
+  {
+   "city": "Seattle",
+   "country": "United States",
+   "lat": 47.606,
+   "lng": -122.332,
+   "visits": 193
+  },
+  {
+   "city": "Singapore",
+   "country": "Singapore",
+   "lat": 1.29,
+   "lng": 103.85,
+   "visits": 153
+  },
+  {
+   "city": "Lanzhou",
+   "country": "China",
+   "lat": 36.057,
+   "lng": 103.84,
+   "visits": 113
+  },
+  {
+   "city": "San Jose",
+   "country": "United States",
+   "lat": 37.339,
+   "lng": -121.895,
+   "visits": 94
+  },
+  {
+   "city": "Boston",
+   "country": "United States",
+   "lat": 42.358,
+   "lng": -71.06,
+   "visits": 75
+  },
+  {
+   "city": "Bengaluru",
+   "country": "India",
+   "lat": 12.972,
+   "lng": 77.594,
+   "visits": 70
+  },
+  {
+   "city": "Mumbai",
+   "country": "India",
+   "lat": 19.073,
+   "lng": 72.883,
+   "visits": 58
+  },
+  {
+   "city": "Pittsburgh",
+   "country": "United States",
+   "lat": 40.441,
+   "lng": -79.996,
+   "visits": 55
+  },
+  {
+   "city": "Council Bluffs",
+   "country": "United States",
+   "lat": 41.262,
+   "lng": -95.861,
+   "visits": 52
+  },
+  {
+   "city": "Shanghai",
+   "country": "China",
+   "lat": 31.222,
+   "lng": 121.458,
+   "visits": 50
+  },
+  {
+   "city": "Tianjin",
+   "country": "China",
+   "lat": 39.142,
+   "lng": 117.177,
+   "visits": 41
+  },
+  {
+   "city": "Beijing",
+   "country": "China",
+   "lat": 39.907,
+   "lng": 116.397,
+   "visits": 40
+  },
+  {
+   "city": "New York",
+   "country": "United States",
+   "lat": 40.714,
+   "lng": -74.006,
+   "visits": 39
+  },
+  {
+   "city": "Pune",
+   "country": "India",
+   "lat": 18.52,
+   "lng": 73.855,
+   "visits": 37
+  },
+  {
+   "city": "Natick",
+   "country": "United States",
+   "lat": 42.283,
+   "lng": -71.35,
+   "visits": 36
+  },
+  {
+   "city": "Chengdu",
+   "country": "China",
+   "lat": 30.667,
+   "lng": 104.067,
+   "visits": 35
+  },
+  {
+   "city": "Des Moines",
+   "country": "United States",
+   "lat": 41.601,
+   "lng": -93.609,
+   "visits": 35
+  },
+  {
+   "city": "Ashburn",
+   "country": "United States",
+   "lat": 39.044,
+   "lng": -77.487,
+   "visits": 34
+  },
+  {
+   "city": "Delhi",
+   "country": "India",
+   "lat": 28.652,
+   "lng": 77.231,
+   "visits": 31
+  },
+  {
+   "city": "Xi'An",
+   "country": "China",
+   "lat": 34.258,
+   "lng": 108.929,
+   "visits": 31
+  },
+  {
+   "city": "Chicago",
+   "country": "United States",
+   "lat": 41.85,
+   "lng": -87.65,
+   "visits": 30
+  },
+  {
+   "city": "Chongqing",
+   "country": "China",
+   "lat": 29.56,
+   "lng": 106.558,
+   "visits": 29
+  },
+  {
+   "city": "San Francisco",
+   "country": "United States",
+   "lat": 37.775,
+   "lng": -122.419,
+   "visits": 27
+  },
+  {
+   "city": "Chennai",
+   "country": "India",
+   "lat": 13.088,
+   "lng": 80.278,
+   "visits": 26
+  },
+  {
+   "city": "Santa Clara",
+   "country": "United States",
+   "lat": 37.354,
+   "lng": -121.955,
+   "visits": 26
+  },
+  {
+   "city": "Dalian",
+   "country": "China",
+   "lat": 38.912,
+   "lng": 121.602,
+   "visits": 25
+  },
+  {
+   "city": "Hangzhou",
+   "country": "China",
+   "lat": 30.294,
+   "lng": 120.161,
+   "visits": 25
+  },
+  {
+   "city": "Hyderabad",
+   "country": "India",
+   "lat": 17.384,
+   "lng": 78.456,
+   "visits": 24
+  },
+  {
+   "city": "Moses Lake",
+   "country": "United States",
+   "lat": 47.13,
+   "lng": -119.278,
+   "visits": 24
+  },
+  {
+   "city": "Suzhou",
+   "country": "China",
+   "lat": 31.304,
+   "lng": 120.595,
+   "visits": 23
+  },
+  {
+   "city": "Ahmedabad",
+   "country": "India",
+   "lat": 23.026,
+   "lng": 72.587,
+   "visits": 22
+  },
+  {
+   "city": "Nanjing",
+   "country": "China",
+   "lat": 32.062,
+   "lng": 118.778,
+   "visits": 22
+  },
+  {
+   "city": "Phoenix",
+   "country": "United States",
+   "lat": 33.448,
+   "lng": -112.074,
+   "visits": 22
+  },
+  {
+   "city": "Wuhan",
+   "country": "China",
+   "lat": 30.583,
+   "lng": 114.267,
+   "visits": 22
+  },
+  {
+   "city": "Boardman",
+   "country": "United States",
+   "lat": 41.024,
+   "lng": -80.663,
+   "visits": 21
+  },
+  {
+   "city": "Los Angeles",
+   "country": "United States",
+   "lat": 34.052,
+   "lng": -118.244,
+   "visits": 21
+  },
+  {
+   "city": "Xiamen",
+   "country": "China",
+   "lat": 24.48,
+   "lng": 118.082,
+   "visits": 20
+  },
+  {
+   "city": "Kansas City",
+   "country": "United States",
+   "lat": 39.1,
+   "lng": -94.579,
+   "visits": 19
+  },
+  {
+   "city": "Shenzhen",
+   "country": "China",
+   "lat": 22.546,
+   "lng": 114.068,
+   "visits": 19
+  },
+  {
+   "city": "Cheyenne",
+   "country": "United States",
+   "lat": 41.14,
+   "lng": -104.82,
+   "visits": 18
+  },
+  {
+   "city": "Fuzhou",
+   "country": "China",
+   "lat": 26.061,
+   "lng": 119.306,
+   "visits": 17
+  },
+  {
+   "city": "San Antonio",
+   "country": "United States",
+   "lat": 29.424,
+   "lng": -98.494,
+   "visits": 17
+  },
+  {
+   "city": "Seoul",
+   "country": "South Korea",
+   "lat": 37.566,
+   "lng": 126.978,
+   "visits": 17
+  },
+  {
+   "city": "Nanchang",
+   "country": "China",
+   "lat": 28.684,
+   "lng": 115.853,
+   "visits": 16
+  },
+  {
+   "city": "Jaipur",
+   "country": "India",
+   "lat": 26.92,
+   "lng": 75.788,
+   "visits": 15
+  },
+  {
+   "city": "San Diego",
+   "country": "United States",
+   "lat": 32.716,
+   "lng": -117.165,
+   "visits": 15
+  },
+  {
+   "city": "Austin",
+   "country": "United States",
+   "lat": 30.267,
+   "lng": -97.743,
+   "visits": 13
+  },
+  {
+   "city": "Glenview",
+   "country": "United States",
+   "lat": 42.07,
+   "lng": -87.788,
+   "visits": 13
+  },
+  {
+   "city": "Guilin",
+   "country": "China",
+   "lat": 25.28,
+   "lng": 110.296,
+   "visits": 13
+  },
+  {
+   "city": "Mountain View",
+   "country": "United States",
+   "lat": 37.386,
+   "lng": -122.084,
+   "visits": 13
+  },
+  {
+   "city": "Noida",
+   "country": "India",
+   "lat": 28.58,
+   "lng": 77.33,
+   "visits": 13
+  },
+  {
+   "city": "Puteaux",
+   "country": "France",
+   "lat": 48.883,
+   "lng": 2.239,
+   "visits": 13
+  },
+  {
+   "city": "Sanya",
+   "country": "China",
+   "lat": 18.254,
+   "lng": 109.509,
+   "visits": 13
+  },
+  {
+   "city": "Zhengzhou",
+   "country": "China",
+   "lat": 34.758,
+   "lng": 113.649,
+   "visits": 13
+  },
+  {
+   "city": "Jiaxing",
+   "country": "China",
+   "lat": 30.752,
+   "lng": 120.75,
+   "visits": 12
+  },
+  {
+   "city": "Guiyang",
+   "country": "China",
+   "lat": 26.583,
+   "lng": 106.717,
+   "visits": 11
+  },
+  {
+   "city": "Philadelphia",
+   "country": "United States",
+   "lat": 39.952,
+   "lng": -75.164,
+   "visits": 11
+  },
+  {
+   "city": "Ghaziabad",
+   "country": "India",
+   "lat": 28.665,
+   "lng": 77.439,
+   "visits": 10
+  },
+  {
+   "city": "Guangzhou",
+   "country": "China",
+   "lat": 23.117,
+   "lng": 113.25,
+   "visits": 10
+  },
+  {
+   "city": "Jinhua",
+   "country": "China",
+   "lat": 29.107,
+   "lng": 119.644,
+   "visits": 10
+  },
+  {
+   "city": "Karachi",
+   "country": "Pakistan",
+   "lat": 24.861,
+   "lng": 67.01,
+   "visits": 10
+  },
+  {
+   "city": "Nanning",
+   "country": "China",
+   "lat": 22.817,
+   "lng": 108.317,
+   "visits": 10
+  },
+  {
+   "city": "New Orleans",
+   "country": "United States",
+   "lat": 29.955,
+   "lng": -90.075,
+   "visits": 10
+  },
+  {
+   "city": "Newton",
+   "country": "United States",
+   "lat": 42.337,
+   "lng": -71.209,
+   "visits": 10
+  },
+  {
+   "city": "Palo Alto",
+   "country": "United States",
+   "lat": 37.442,
+   "lng": -122.143,
+   "visits": 10
+  },
+  {
+   "city": "Shenyang",
+   "country": "China",
+   "lat": 41.792,
+   "lng": 123.433,
+   "visits": 10
+  },
+  {
+   "city": "Sugar Land",
+   "country": "United States",
+   "lat": 29.62,
+   "lng": -95.635,
+   "visits": 10
+  },
+  {
+   "city": "Changchun",
+   "country": "China",
+   "lat": 43.88,
+   "lng": 125.323,
+   "visits": 9
+  },
+  {
+   "city": "Fremont",
+   "country": "United States",
+   "lat": 37.548,
+   "lng": -121.989,
+   "visits": 9
+  },
+  {
+   "city": "Ann Arbor",
+   "country": "United States",
+   "lat": 42.278,
+   "lng": -83.741,
+   "visits": 8
+  },
+  {
+   "city": "Baltimore",
+   "country": "United States",
+   "lat": 39.29,
+   "lng": -76.612,
+   "visits": 8
+  },
+  {
+   "city": "Bhubaneswar",
+   "country": "India",
+   "lat": 20.272,
+   "lng": 85.834,
+   "visits": 8
+  },
+  {
+   "city": "Detroit",
+   "country": "United States",
+   "lat": 42.331,
+   "lng": -83.046,
+   "visits": 8
+  },
+  {
+   "city": "Flint Hill",
+   "country": "United States",
+   "lat": 38.881,
+   "lng": -77.301,
+   "visits": 8
+  },
+  {
+   "city": "London",
+   "country": "United Kingdom",
+   "lat": 51.509,
+   "lng": -0.126,
+   "visits": 8
+  },
+  {
+   "city": "Zhuhai",
+   "country": "China",
+   "lat": 22.277,
+   "lng": 113.568,
+   "visits": 8
+  },
+  {
+   "city": "Bonn",
+   "country": "Germany",
+   "lat": 50.734,
+   "lng": 7.095,
+   "visits": 7
+  },
+  {
+   "city": "Jinan",
+   "country": "China",
+   "lat": 36.668,
+   "lng": 116.997,
+   "visits": 7
+  },
+  {
+   "city": "Kunming",
+   "country": "China",
+   "lat": 25.039,
+   "lng": 102.718,
+   "visits": 7
+  },
+  {
+   "city": "Midlothian",
+   "country": "United States",
+   "lat": 32.482,
+   "lng": -96.994,
+   "visits": 7
+  },
+  {
+   "city": "Minneapolis",
+   "country": "United States",
+   "lat": 44.98,
+   "lng": -93.264,
+   "visits": 7
+  },
+  {
+   "city": "Nagpur",
+   "country": "India",
+   "lat": 21.146,
+   "lng": 79.085,
+   "visits": 7
+  },
+  {
+   "city": "Sonipat",
+   "country": "India",
+   "lat": 28.995,
+   "lng": 77.019,
+   "visits": 7
+  },
+  {
+   "city": "Washington",
+   "country": "United States",
+   "lat": 38.895,
+   "lng": -77.036,
+   "visits": 7
+  },
+  {
+   "city": "Dallas",
+   "country": "United States",
+   "lat": 32.783,
+   "lng": -96.807,
+   "visits": 6
+  },
+  {
+   "city": "Framingham",
+   "country": "United States",
+   "lat": 42.279,
+   "lng": -71.416,
+   "visits": 6
+  },
+  {
+   "city": "Harbin",
+   "country": "China",
+   "lat": 45.75,
+   "lng": 126.65,
+   "visits": 6
+  },
+  {
+   "city": "Houston",
+   "country": "United States",
+   "lat": 29.763,
+   "lng": -95.363,
+   "visits": 6
+  },
+  {
+   "city": "Marietta",
+   "country": "United States",
+   "lat": 33.953,
+   "lng": -84.55,
+   "visits": 6
+  },
+  {
+   "city": "New Delhi",
+   "country": "India",
+   "lat": 28.621,
+   "lng": 77.215,
+   "visits": 6
+  },
+  {
+   "city": "Paris",
+   "country": "France",
+   "lat": 48.853,
+   "lng": 2.349,
+   "visits": 6
+  },
+  {
+   "city": "Visakhapatnam",
+   "country": "India",
+   "lat": 17.68,
+   "lng": 83.202,
+   "visits": 6
+  },
+  {
+   "city": "Changsha",
+   "country": "China",
+   "lat": 28.199,
+   "lng": 112.971,
+   "visits": 5
+  },
+  {
+   "city": "Charlotte",
+   "country": "United States",
+   "lat": 35.227,
+   "lng": -80.843,
+   "visits": 5
+  },
+  {
+   "city": "Gurugram",
+   "country": "India",
+   "lat": 28.46,
+   "lng": 77.026,
+   "visits": 5
+  },
+  {
+   "city": "Hefei",
+   "country": "China",
+   "lat": 31.864,
+   "lng": 117.281,
+   "visits": 5
+  },
+  {
+   "city": "Hong Kong",
+   "country": "Hong Kong",
+   "lat": 22.278,
+   "lng": 114.175,
+   "visits": 5
+  },
+  {
+   "city": "Indore",
+   "country": "India",
+   "lat": 22.718,
+   "lng": 75.833,
+   "visits": 5
+  },
+  {
+   "city": "Kolkata",
+   "country": "India",
+   "lat": 22.563,
+   "lng": 88.363,
+   "visits": 5
+  },
+  {
+   "city": "Mobile",
+   "country": "United States",
+   "lat": 30.694,
+   "lng": -88.043,
+   "visits": 5
+  },
+  {
+   "city": "Ningbo",
+   "country": "China",
+   "lat": 29.878,
+   "lng": 121.549,
+   "visits": 5
+  },
+  {
+   "city": "Qinhuangdao",
+   "country": "China",
+   "lat": 39.941,
+   "lng": 119.589,
+   "visits": 5
+  },
+  {
+   "city": "Redmond",
+   "country": "United States",
+   "lat": 47.674,
+   "lng": -122.122,
+   "visits": 5
+  },
+  {
+   "city": "Reston",
+   "country": "United States",
+   "lat": 38.969,
+   "lng": -77.341,
+   "visits": 5
+  },
+  {
+   "city": "Rochester",
+   "country": "United States",
+   "lat": 43.155,
+   "lng": -77.616,
+   "visits": 5
+  },
+  {
+   "city": "Surat",
+   "country": "India",
+   "lat": 21.196,
+   "lng": 72.83,
+   "visits": 5
+  },
+  {
+   "city": "Taiyuan",
+   "country": "China",
+   "lat": 37.869,
+   "lng": 112.56,
+   "visits": 5
+  },
+  {
+   "city": "Urbana",
+   "country": "United States",
+   "lat": 40.111,
+   "lng": -88.207,
+   "visits": 5
+  },
+  {
+   "city": "Wuxi",
+   "country": "China",
+   "lat": 31.569,
+   "lng": 120.289,
+   "visits": 5
+  },
+  {
+   "city": "Zurich",
+   "country": "Switzerland",
+   "lat": 47.367,
+   "lng": 8.55,
+   "visits": 5
+  },
+  {
+   "city": "Bellevue",
+   "country": "United States",
+   "lat": 47.61,
+   "lng": -122.201,
+   "visits": 4
+  },
+  {
+   "city": "Bhopal",
+   "country": "India",
+   "lat": 23.255,
+   "lng": 77.403,
+   "visits": 4
+  },
+  {
+   "city": "Chantilly",
+   "country": "United States",
+   "lat": 38.894,
+   "lng": -77.431,
+   "visits": 4
+  },
+  {
+   "city": "College Park",
+   "country": "United States",
+   "lat": 38.981,
+   "lng": -76.937,
+   "visits": 4
+  },
+  {
+   "city": "Columbus",
+   "country": "United States",
+   "lat": 39.961,
+   "lng": -82.999,
+   "visits": 4
+  },
+  {
+   "city": "Guwahati",
+   "country": "India",
+   "lat": 26.184,
+   "lng": 91.746,
+   "visits": 4
+  },
+  {
+   "city": "Indianapolis",
+   "country": "United States",
+   "lat": 39.768,
+   "lng": -86.158,
+   "visits": 4
+  },
+  {
+   "city": "Jersey City",
+   "country": "United States",
+   "lat": 40.728,
+   "lng": -74.078,
+   "visits": 4
+  },
+  {
+   "city": "Lagos",
+   "country": "Nigeria",
+   "lat": 6.454,
+   "lng": 3.395,
+   "visits": 4
+  },
+  {
+   "city": "Lakewood",
+   "country": "United States",
+   "lat": 39.705,
+   "lng": -105.081,
+   "visits": 4
+  },
+  {
+   "city": "Los Altos",
+   "country": "United States",
+   "lat": 37.385,
+   "lng": -122.114,
+   "visits": 4
+  },
+  {
+   "city": "Ludhiana",
+   "country": "India",
+   "lat": 30.912,
+   "lng": 75.854,
+   "visits": 4
+  },
+  {
+   "city": "Menlo Park",
+   "country": "United States",
+   "lat": 37.454,
+   "lng": -122.182,
+   "visits": 4
+  },
+  {
+   "city": "Montreal",
+   "country": "Canada",
+   "lat": 45.509,
+   "lng": -73.588,
+   "visits": 4
+  },
+  {
+   "city": "Orlando",
+   "country": "United States",
+   "lat": 28.538,
+   "lng": -81.379,
+   "visits": 4
+  },
+  {
+   "city": "Patna",
+   "country": "India",
+   "lat": 25.594,
+   "lng": 85.136,
+   "visits": 4
+  },
+  {
+   "city": "Prayagraj",
+   "country": "India",
+   "lat": 25.445,
+   "lng": 81.843,
+   "visits": 4
+  },
+  {
+   "city": "Providence",
+   "country": "United States",
+   "lat": 41.824,
+   "lng": -71.413,
+   "visits": 4
+  },
+  {
+   "city": "Qingdao",
+   "country": "China",
+   "lat": 36.065,
+   "lng": 120.38,
+   "visits": 4
+  },
+  {
+   "city": "Salinas",
+   "country": "United States",
+   "lat": 36.678,
+   "lng": -121.656,
+   "visits": 4
+  },
+  {
+   "city": "San Carlos",
+   "country": "United States",
+   "lat": 37.507,
+   "lng": -122.261,
+   "visits": 4
+  },
+  {
+   "city": "Sancoale",
+   "country": "India",
+   "lat": 15.378,
+   "lng": 73.904,
+   "visits": 4
+  },
+  {
+   "city": "Suwon-si",
+   "country": "South Korea",
+   "lat": 37.278,
+   "lng": 127.032,
+   "visits": 4
+  },
+  {
+   "city": "Urumqi",
+   "country": "China",
+   "lat": 43.801,
+   "lng": 87.6,
+   "visits": 4
+  },
+  {
+   "city": "Vadodara",
+   "country": "India",
+   "lat": 22.299,
+   "lng": 73.208,
+   "visits": 4
+  },
+  {
+   "city": "Waukesha",
+   "country": "United States",
+   "lat": 43.012,
+   "lng": -88.231,
+   "visits": 4
+  },
+  {
+   "city": "West Haven",
+   "country": "United States",
+   "lat": 41.271,
+   "lng": -72.947,
+   "visits": 4
+  },
+  {
+   "city": "West Lafayette",
+   "country": "United States",
+   "lat": 40.426,
+   "lng": -86.908,
+   "visits": 4
+  },
+  {
+   "city": "Yinchuan",
+   "country": "China",
+   "lat": 38.468,
+   "lng": 106.273,
+   "visits": 4
+  },
+  {
+   "city": "Baoding",
+   "country": "China",
+   "lat": 38.873,
+   "lng": 115.462,
+   "visits": 3
+  },
+  {
+   "city": "Bartlesville",
+   "country": "United States",
+   "lat": 36.747,
+   "lng": -95.981,
+   "visits": 3
+  },
+  {
+   "city": "Berkeley",
+   "country": "United States",
+   "lat": 37.872,
+   "lng": -122.273,
+   "visits": 3
+  },
+  {
+   "city": "Berlin",
+   "country": "Germany",
+   "lat": 52.524,
+   "lng": 13.411,
+   "visits": 3
+  },
+  {
+   "city": "Cambridge",
+   "country": "United States",
+   "lat": 42.375,
+   "lng": -71.106,
+   "visits": 3
+  },
+  {
+   "city": "Chandigarh",
+   "country": "India",
+   "lat": 30.736,
+   "lng": 76.788,
+   "visits": 3
+  },
+  {
+   "city": "Denver",
+   "country": "United States",
+   "lat": 39.739,
+   "lng": -104.985,
+   "visits": 3
+  },
+  {
+   "city": "Dhaka",
+   "country": "Bangladesh",
+   "lat": 23.71,
+   "lng": 90.407,
+   "visits": 3
+  },
+  {
+   "city": "Fort Worth",
+   "country": "United States",
+   "lat": 32.725,
+   "lng": -97.321,
+   "visits": 3
+  },
+  {
+   "city": "Freiburg im Breisgau",
+   "country": "Germany",
+   "lat": 47.996,
+   "lng": 7.852,
+   "visits": 3
+  },
+  {
+   "city": "Greater Noida",
+   "country": "India",
+   "lat": 28.496,
+   "lng": 77.536,
+   "visits": 3
+  },
+  {
+   "city": "Highland Park",
+   "country": "United States",
+   "lat": 42.182,
+   "lng": -87.8,
+   "visits": 3
+  },
+  {
+   "city": "Hulunbuir",
+   "country": "China",
+   "lat": 49.211,
+   "lng": 119.756,
+   "visits": 3
+  },
+  {
+   "city": "Johns Creek",
+   "country": "United States",
+   "lat": 34.029,
+   "lng": -84.199,
+   "visits": 3
+  },
+  {
+   "city": "Lahore",
+   "country": "Pakistan",
+   "lat": 31.558,
+   "lng": 74.351,
+   "visits": 3
+  },
+  {
+   "city": "Liuzhou",
+   "country": "China",
+   "lat": 24.324,
+   "lng": 109.407,
+   "visits": 3
+  },
+  {
+   "city": "Lucknow",
+   "country": "India",
+   "lat": 26.839,
+   "lng": 80.923,
+   "visits": 3
+  },
+  {
+   "city": "Manipal",
+   "country": "India",
+   "lat": 13.35,
+   "lng": 74.783,
+   "visits": 3
+  },
+  {
+   "city": "Navi Mumbai",
+   "country": "India",
+   "lat": 19.037,
+   "lng": 73.016,
+   "visits": 3
+  },
+  {
+   "city": "Nottingham",
+   "country": "United Kingdom",
+   "lat": 52.954,
+   "lng": -1.15,
+   "visits": 3
+  },
+  {
+   "city": "Pleasanton",
+   "country": "United States",
+   "lat": 37.662,
+   "lng": -121.875,
+   "visits": 3
+  },
+  {
+   "city": "Richland",
+   "country": "United States",
+   "lat": 46.286,
+   "lng": -119.284,
+   "visits": 3
+  },
+  {
+   "city": "Sunnyvale",
+   "country": "United States",
+   "lat": 37.369,
+   "lng": -122.036,
+   "visits": 3
+  },
+  {
+   "city": "Sydney",
+   "country": "Australia",
+   "lat": -33.868,
+   "lng": 151.207,
+   "visits": 3
+  },
+  {
+   "city": "Tempe",
+   "country": "United States",
+   "lat": 33.415,
+   "lng": -111.909,
+   "visits": 3
+  },
+  {
+   "city": "Toledo",
+   "country": "United States",
+   "lat": 41.664,
+   "lng": -83.555,
+   "visits": 3
+  },
+  {
+   "city": "Toronto",
+   "country": "Canada",
+   "lat": 43.653,
+   "lng": -79.384,
+   "visits": 3
+  },
+  {
+   "city": "Waterford",
+   "country": "United States",
+   "lat": 42.693,
+   "lng": -83.412,
+   "visits": 3
+  },
+  {
+   "city": "Woburn",
+   "country": "United States",
+   "lat": 42.479,
+   "lng": -71.152,
+   "visits": 3
+  },
+  {
+   "city": "Worcester",
+   "country": "United States",
+   "lat": 42.263,
+   "lng": -71.802,
+   "visits": 3
+  },
+  {
+   "city": "Zhangjiajie",
+   "country": "China",
+   "lat": 29.129,
+   "lng": 110.478,
+   "visits": 3
+  },
+  {
+   "city": "Zhanjiang",
+   "country": "China",
+   "lat": 21.234,
+   "lng": 110.387,
+   "visits": 3
+  },
+  {
+   "city": "Agra",
+   "country": "India",
+   "lat": 27.183,
+   "lng": 78.017,
+   "visits": 2
+  },
+  {
+   "city": "Albany",
+   "country": "United States",
+   "lat": 42.653,
+   "lng": -73.756,
+   "visits": 2
+  },
+  {
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "lat": 52.374,
+   "lng": 4.89,
+   "visits": 2
+  },
+  {
+   "city": "Arlington",
+   "country": "United States",
+   "lat": 32.736,
+   "lng": -97.108,
+   "visits": 2
+  },
+  {
+   "city": "Bad Oeynhausen",
+   "country": "Germany",
+   "lat": 52.207,
+   "lng": 8.804,
+   "visits": 2
+  },
+  {
+   "city": "Bath",
+   "country": "United Kingdom",
+   "lat": 51.375,
+   "lng": -2.362,
+   "visits": 2
+  },
+  {
+   "city": "Biratnagar",
+   "country": "Nepal",
+   "lat": 26.455,
+   "lng": 87.27,
+   "visits": 2
+  },
+  {
+   "city": "Butzbach",
+   "country": "Germany",
+   "lat": 50.434,
+   "lng": 8.671,
+   "visits": 2
+  },
+  {
+   "city": "Cambridge",
+   "country": "United Kingdom",
+   "lat": 52.2,
+   "lng": 0.117,
+   "visits": 2
+  },
+  {
+   "city": "Cape Coral",
+   "country": "United States",
+   "lat": 26.563,
+   "lng": -81.95,
+   "visits": 2
+  },
+  {
+   "city": "Champaign",
+   "country": "United States",
+   "lat": 40.116,
+   "lng": -88.243,
+   "visits": 2
+  },
+  {
+   "city": "Concord",
+   "country": "United States",
+   "lat": 37.978,
+   "lng": -122.031,
+   "visits": 2
+  },
+  {
+   "city": "Cupertino",
+   "country": "United States",
+   "lat": 37.323,
+   "lng": -122.032,
+   "visits": 2
+  },
+  {
+   "city": "Daejeon",
+   "country": "South Korea",
+   "lat": 36.35,
+   "lng": 127.385,
+   "visits": 2
+  },
+  {
+   "city": "Dali",
+   "country": "China",
+   "lat": 25.585,
+   "lng": 100.212,
+   "visits": 2
+  },
+  {
+   "city": "Dhule",
+   "country": "India",
+   "lat": 20.901,
+   "lng": 74.777,
+   "visits": 2
+  },
+  {
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "lat": 25.077,
+   "lng": 55.309,
+   "visits": 2
+  },
+  {
+   "city": "Frankfurt",
+   "country": "Germany",
+   "lat": 50.116,
+   "lng": 8.684,
+   "visits": 2
+  },
+  {
+   "city": "Gandhidham",
+   "country": "India",
+   "lat": 23.083,
+   "lng": 70.133,
+   "visits": 2
+  },
+  {
+   "city": "Gandhinagar",
+   "country": "India",
+   "lat": 23.217,
+   "lng": 72.683,
+   "visits": 2
+  },
+  {
+   "city": "Garching",
+   "country": "Germany",
+   "lat": 48.249,
+   "lng": 11.651,
+   "visits": 2
+  },
+  {
+   "city": "Giza",
+   "country": "Egypt",
+   "lat": 30.009,
+   "lng": 31.209,
+   "visits": 2
+  },
+  {
+   "city": "Glastonbury",
+   "country": "United States",
+   "lat": 41.712,
+   "lng": -72.608,
+   "visits": 2
+  },
+  {
+   "city": "Imperial",
+   "country": "United States",
+   "lat": 32.848,
+   "lng": -115.569,
+   "visits": 2
+  },
+  {
+   "city": "Ji'An",
+   "country": "China",
+   "lat": 27.117,
+   "lng": 114.979,
+   "visits": 2
+  },
+  {
+   "city": "Kanpur",
+   "country": "India",
+   "lat": 26.465,
+   "lng": 80.35,
+   "visits": 2
+  },
+  {
+   "city": "Kent",
+   "country": "United States",
+   "lat": 47.381,
+   "lng": -122.235,
+   "visits": 2
+  },
+  {
+   "city": "Kirkland",
+   "country": "United States",
+   "lat": 47.681,
+   "lng": -122.209,
+   "visits": 2
+  },
+  {
+   "city": "La Canada Flintridge",
+   "country": "United States",
+   "lat": 34.199,
+   "lng": -118.188,
+   "visits": 2
+  },
+  {
+   "city": "Lowell",
+   "country": "United States",
+   "lat": 42.633,
+   "lng": -71.316,
+   "visits": 2
+  },
+  {
+   "city": "Madison",
+   "country": "United States",
+   "lat": 43.073,
+   "lng": -89.401,
+   "visits": 2
+  },
+  {
+   "city": "Mangaluru",
+   "country": "India",
+   "lat": 12.917,
+   "lng": 74.856,
+   "visits": 2
+  },
+  {
+   "city": "Miami",
+   "country": "United States",
+   "lat": 25.774,
+   "lng": -80.194,
+   "visits": 2
+  },
+  {
+   "city": "Milan",
+   "country": "Italy",
+   "lat": 45.464,
+   "lng": 9.19,
+   "visits": 2
+  },
+  {
+   "city": "Mississauga",
+   "country": "Canada",
+   "lat": 43.579,
+   "lng": -79.658,
+   "visits": 2
+  },
+  {
+   "city": "Nashua",
+   "country": "United States",
+   "lat": 42.765,
+   "lng": -71.468,
+   "visits": 2
+  },
+  {
+   "city": "North Charleston",
+   "country": "United States",
+   "lat": 32.855,
+   "lng": -79.975,
+   "visits": 2
+  },
+  {
+   "city": "Omaha",
+   "country": "United States",
+   "lat": 41.256,
+   "lng": -95.94,
+   "visits": 2
+  },
+  {
+   "city": "Orem",
+   "country": "United States",
+   "lat": 40.297,
+   "lng": -111.695,
+   "visits": 2
+  },
+  {
+   "city": "Oxford",
+   "country": "United Kingdom",
+   "lat": 51.752,
+   "lng": -1.256,
+   "visits": 2
+  },
+  {
+   "city": "Palm Springs",
+   "country": "United States",
+   "lat": 33.83,
+   "lng": -116.545,
+   "visits": 2
+  },
+  {
+   "city": "Panipat",
+   "country": "India",
+   "lat": 29.387,
+   "lng": 76.968,
+   "visits": 2
+  },
+  {
+   "city": "Pasadena",
+   "country": "United States",
+   "lat": 29.691,
+   "lng": -95.209,
+   "visits": 2
+  },
+  {
+   "city": "Patiala",
+   "country": "India",
+   "lat": 30.336,
+   "lng": 76.392,
+   "visits": 2
+  },
+  {
+   "city": "Pimpri-Chinchwad",
+   "country": "India",
+   "lat": 18.619,
+   "lng": 73.804,
+   "visits": 2
+  },
+  {
+   "city": "Redwood City",
+   "country": "United States",
+   "lat": 37.485,
+   "lng": -122.236,
+   "visits": 2
+  },
+  {
+   "city": "Renton",
+   "country": "United States",
+   "lat": 47.483,
+   "lng": -122.217,
+   "visits": 2
+  },
+  {
+   "city": "Sacramento",
+   "country": "United States",
+   "lat": 38.582,
+   "lng": -121.494,
+   "visits": 2
+  },
+  {
+   "city": "Salem",
+   "country": "United States",
+   "lat": 44.943,
+   "lng": -123.035,
+   "visits": 2
+  },
+  {
+   "city": "Sammamish",
+   "country": "United States",
+   "lat": 47.642,
+   "lng": -122.08,
+   "visits": 2
+  },
+  {
+   "city": "Sfax",
+   "country": "Tunisia",
+   "lat": 34.741,
+   "lng": 10.76,
+   "visits": 2
+  },
+  {
+   "city": "Sinsheim",
+   "country": "Germany",
+   "lat": 49.253,
+   "lng": 8.879,
+   "visits": 2
+  },
+  {
+   "city": "Solapur",
+   "country": "India",
+   "lat": 17.672,
+   "lng": 75.91,
+   "visits": 2
+  },
+  {
+   "city": "Stuttgart",
+   "country": "Germany",
+   "lat": 48.782,
+   "lng": 9.177,
+   "visits": 2
+  },
+  {
+   "city": "Suwanee",
+   "country": "United States",
+   "lat": 34.051,
+   "lng": -84.071,
+   "visits": 2
+  },
+  {
+   "city": "Tacoma",
+   "country": "United States",
+   "lat": 47.253,
+   "lng": -122.444,
+   "visits": 2
+  },
+  {
+   "city": "The Woodlands",
+   "country": "United States",
+   "lat": 30.158,
+   "lng": -95.489,
+   "visits": 2
+  },
+  {
+   "city": "Tucson",
+   "country": "United States",
+   "lat": 32.222,
+   "lng": -110.926,
+   "visits": 2
+  },
+  {
+   "city": "Vienna",
+   "country": "Austria",
+   "lat": 48.208,
+   "lng": 16.372,
+   "visits": 2
+  },
+  {
+   "city": "Warsaw",
+   "country": "Poland",
+   "lat": 52.23,
+   "lng": 21.012,
+   "visits": 2
+  },
+  {
+   "city": "Aachen",
+   "country": "Germany",
+   "lat": 50.777,
+   "lng": 6.083,
+   "visits": 1
+  },
+  {
+   "city": "Aberdeen",
+   "country": "United Kingdom",
+   "lat": 57.144,
+   "lng": -2.098,
+   "visits": 1
+  },
+  {
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "lat": 24.451,
+   "lng": 54.397,
+   "visits": 1
+  },
+  {
+   "city": "Adachi City",
+   "country": "Japan",
+   "lat": 35.763,
+   "lng": 139.808,
+   "visits": 1
+  },
+  {
+   "city": "Alexandria",
+   "country": "United States",
+   "lat": 38.805,
+   "lng": -77.047,
+   "visits": 1
+  },
+  {
+   "city": "Aligarh",
+   "country": "India",
+   "lat": 27.881,
+   "lng": 78.075,
+   "visits": 1
+  },
+  {
+   "city": "Amravati",
+   "country": "India",
+   "lat": 20.933,
+   "lng": 77.75,
+   "visits": 1
+  },
+  {
+   "city": "Amritsar",
+   "country": "India",
+   "lat": 31.622,
+   "lng": 74.875,
+   "visits": 1
+  },
+  {
+   "city": "Andira",
+   "country": "Brazil",
+   "lat": -23.051,
+   "lng": -50.229,
+   "visits": 1
+  },
+  {
+   "city": "Ankara",
+   "country": "Türkiye",
+   "lat": 39.92,
+   "lng": 32.854,
+   "visits": 1
+  },
+  {
+   "city": "Antioch",
+   "country": "United States",
+   "lat": 38.005,
+   "lng": -121.806,
+   "visits": 1
+  },
+  {
+   "city": "Argenteuil",
+   "country": "France",
+   "lat": 48.948,
+   "lng": 2.247,
+   "visits": 1
+  },
+  {
+   "city": "Astana",
+   "country": "Kazakhstan",
+   "lat": 51.18,
+   "lng": 71.446,
+   "visits": 1
+  },
+  {
+   "city": "Atwater",
+   "country": "United States",
+   "lat": 37.348,
+   "lng": -120.609,
+   "visits": 1
+  },
+  {
+   "city": "Aurangabad",
+   "country": "India",
+   "lat": 19.878,
+   "lng": 75.342,
+   "visits": 1
+  },
+  {
+   "city": "Baden-Baden",
+   "country": "Germany",
+   "lat": 48.761,
+   "lng": 8.24,
+   "visits": 1
+  },
+  {
+   "city": "Bakersfield",
+   "country": "United States",
+   "lat": 35.373,
+   "lng": -119.019,
+   "visits": 1
+  },
+  {
+   "city": "Basel",
+   "country": "Switzerland",
+   "lat": 47.558,
+   "lng": 7.573,
+   "visits": 1
+  },
+  {
+   "city": "Bedford",
+   "country": "Canada",
+   "lat": 44.726,
+   "lng": -63.667,
+   "visits": 1
+  },
+  {
+   "city": "Belle Haven",
+   "country": "United States",
+   "lat": 38.805,
+   "lng": -77.047,
+   "visits": 1
+  },
+  {
+   "city": "Belo Horizonte",
+   "country": "Brazil",
+   "lat": -19.921,
+   "lng": -43.938,
+   "visits": 1
+  },
+  {
+   "city": "Benidorm",
+   "country": "Spain",
+   "lat": 38.538,
+   "lng": -0.131,
+   "visits": 1
+  },
+  {
+   "city": "Bhilwara",
+   "country": "India",
+   "lat": 25.347,
+   "lng": 74.641,
+   "visits": 1
+  },
+  {
+   "city": "Bielefeld",
+   "country": "Germany",
+   "lat": 52.033,
+   "lng": 8.533,
+   "visits": 1
+  },
+  {
+   "city": "Billerica",
+   "country": "United States",
+   "lat": 42.558,
+   "lng": -71.269,
+   "visits": 1
+  },
+  {
+   "city": "Blacksburg",
+   "country": "United States",
+   "lat": 37.23,
+   "lng": -80.414,
+   "visits": 1
+  },
+  {
+   "city": "Brisbane",
+   "country": "Australia",
+   "lat": -27.468,
+   "lng": 153.028,
+   "visits": 1
+  },
+  {
+   "city": "Brookline",
+   "country": "United States",
+   "lat": 42.332,
+   "lng": -71.121,
+   "visits": 1
+  },
+  {
+   "city": "Bucharest",
+   "country": "Romania",
+   "lat": 44.432,
+   "lng": 26.106,
+   "visits": 1
+  },
+  {
+   "city": "Buffalo",
+   "country": "United States",
+   "lat": 42.886,
+   "lng": -78.878,
+   "visits": 1
+  },
+  {
+   "city": "Burke",
+   "country": "United States",
+   "lat": 38.793,
+   "lng": -77.272,
+   "visits": 1
+  },
+  {
+   "city": "Calgary",
+   "country": "Canada",
+   "lat": 51.05,
+   "lng": -114.085,
+   "visits": 1
+  },
+  {
+   "city": "Catalao",
+   "country": "Brazil",
+   "lat": -18.166,
+   "lng": -47.946,
+   "visits": 1
+  },
+  {
+   "city": "Charleston",
+   "country": "United States",
+   "lat": 32.776,
+   "lng": -79.933,
+   "visits": 1
+  },
+  {
+   "city": "Chino Hills",
+   "country": "United States",
+   "lat": 33.994,
+   "lng": -117.759,
+   "visits": 1
+  },
+  {
+   "city": "Chitose",
+   "country": "Japan",
+   "lat": 42.819,
+   "lng": 141.652,
+   "visits": 1
+  },
+  {
+   "city": "Chula Vista",
+   "country": "United States",
+   "lat": 32.64,
+   "lng": -117.084,
+   "visits": 1
+  },
+  {
+   "city": "Clinton",
+   "country": "United States",
+   "lat": 38.765,
+   "lng": -76.898,
+   "visits": 1
+  },
+  {
+   "city": "Coeur d'Alene",
+   "country": "United States",
+   "lat": 47.678,
+   "lng": -116.78,
+   "visits": 1
+  },
+  {
+   "city": "Coimbatore",
+   "country": "India",
+   "lat": 11.006,
+   "lng": 76.966,
+   "visits": 1
+  },
+  {
+   "city": "Commack",
+   "country": "United States",
+   "lat": 40.843,
+   "lng": -73.293,
+   "visits": 1
+  },
+  {
+   "city": "Corrientes",
+   "country": "Argentina",
+   "lat": -27.468,
+   "lng": -58.834,
+   "visits": 1
+  },
+  {
+   "city": "Cumberland",
+   "country": "United States",
+   "lat": 41.967,
+   "lng": -71.433,
+   "visits": 1
+  },
+  {
+   "city": "Cypress",
+   "country": "United States",
+   "lat": 29.969,
+   "lng": -95.697,
+   "visits": 1
+  },
+  {
+   "city": "Daegu",
+   "country": "South Korea",
+   "lat": 35.871,
+   "lng": 128.601,
+   "visits": 1
+  },
+  {
+   "city": "Daly City",
+   "country": "United States",
+   "lat": 37.706,
+   "lng": -122.462,
+   "visits": 1
+  },
+  {
+   "city": "Daytona Beach",
+   "country": "United States",
+   "lat": 29.211,
+   "lng": -81.023,
+   "visits": 1
+  },
+  {
+   "city": "Dibrugarh",
+   "country": "India",
+   "lat": 27.48,
+   "lng": 94.908,
+   "visits": 1
+  },
+  {
+   "city": "Divinopolis",
+   "country": "Brazil",
+   "lat": -20.144,
+   "lng": -44.891,
+   "visits": 1
+  },
+  {
+   "city": "Doha",
+   "country": "Qatar",
+   "lat": 25.285,
+   "lng": 51.531,
+   "visits": 1
+  },
+  {
+   "city": "Douglas",
+   "country": "United States",
+   "lat": 41.835,
+   "lng": -87.618,
+   "visits": 1
+  },
+  {
+   "city": "Dublin",
+   "country": "Ireland",
+   "lat": 53.333,
+   "lng": -6.249,
+   "visits": 1
+  },
+  {
+   "city": "East Hartford",
+   "country": "United States",
+   "lat": 41.782,
+   "lng": -72.612,
+   "visits": 1
+  },
+  {
+   "city": "Edgewater",
+   "country": "United States",
+   "lat": 41.983,
+   "lng": -87.664,
+   "visits": 1
+  },
+  {
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "lat": 55.952,
+   "lng": -3.196,
+   "visits": 1
+  },
+  {
+   "city": "Edison",
+   "country": "United States",
+   "lat": 40.519,
+   "lng": -74.412,
+   "visits": 1
+  },
+  {
+   "city": "El Paso",
+   "country": "United States",
+   "lat": 31.759,
+   "lng": -106.487,
+   "visits": 1
+  },
+  {
+   "city": "Esbjerg",
+   "country": "Denmark",
+   "lat": 55.47,
+   "lng": 8.452,
+   "visits": 1
+  },
+  {
+   "city": "Evanston",
+   "country": "United States",
+   "lat": 42.041,
+   "lng": -87.69,
+   "visits": 1
+  },
+  {
+   "city": "Faridabad",
+   "country": "India",
+   "lat": 28.411,
+   "lng": 77.313,
+   "visits": 1
+  },
+  {
+   "city": "Fort Smith",
+   "country": "United States",
+   "lat": 35.386,
+   "lng": -94.399,
+   "visits": 1
+  },
+  {
+   "city": "Foshan",
+   "country": "China",
+   "lat": 23.027,
+   "lng": 113.131,
+   "visits": 1
+  },
+  {
+   "city": "Frankfurt am Main",
+   "country": "Germany",
+   "lat": 50.116,
+   "lng": 8.684,
+   "visits": 1
+  },
+  {
+   "city": "Franklin",
+   "country": "United States",
+   "lat": 35.925,
+   "lng": -86.869,
+   "visits": 1
+  },
+  {
+   "city": "Fruit Cove",
+   "country": "United States",
+   "lat": 30.111,
+   "lng": -81.642,
+   "visits": 1
+  },
+  {
+   "city": "Fulton",
+   "country": "United States",
+   "lat": 37.972,
+   "lng": -100.873,
+   "visits": 1
+  },
+  {
+   "city": "Gainesville",
+   "country": "United States",
+   "lat": 29.652,
+   "lng": -82.325,
+   "visits": 1
+  },
+  {
+   "city": "Galway",
+   "country": "Ireland",
+   "lat": 53.272,
+   "lng": -9.051,
+   "visits": 1
+  },
+  {
+   "city": "Gangtok",
+   "country": "India",
+   "lat": 27.326,
+   "lng": 88.612,
+   "visits": 1
+  },
+  {
+   "city": "General Trias",
+   "country": "Philippines",
+   "lat": 14.387,
+   "lng": 120.882,
+   "visits": 1
+  },
+  {
+   "city": "Glendale",
+   "country": "United States",
+   "lat": 33.539,
+   "lng": -112.186,
+   "visits": 1
+  },
+  {
+   "city": "Goiania",
+   "country": "Brazil",
+   "lat": -16.679,
+   "lng": -49.254,
+   "visits": 1
+  },
+  {
+   "city": "Goose Creek",
+   "country": "United States",
+   "lat": 32.981,
+   "lng": -80.033,
+   "visits": 1
+  },
+  {
+   "city": "Greensboro",
+   "country": "United States",
+   "lat": 36.073,
+   "lng": -79.792,
+   "visits": 1
+  },
+  {
+   "city": "Guayana City",
+   "country": "Venezuela",
+   "lat": 8.351,
+   "lng": -62.641,
+   "visits": 1
+  },
+  {
+   "city": "Haifa",
+   "country": "Israel",
+   "lat": 32.813,
+   "lng": 34.999,
+   "visits": 1
+  },
+  {
+   "city": "Hammond",
+   "country": "United States",
+   "lat": 41.583,
+   "lng": -87.5,
+   "visits": 1
+  },
+  {
+   "city": "Hanover",
+   "country": "Germany",
+   "lat": 52.371,
+   "lng": 9.733,
+   "visits": 1
+  },
+  {
+   "city": "Hanover",
+   "country": "United States",
+   "lat": 39.193,
+   "lng": -76.724,
+   "visits": 1
+  },
+  {
+   "city": "Harrisburg",
+   "country": "United States",
+   "lat": 40.274,
+   "lng": -76.884,
+   "visits": 1
+  },
+  {
+   "city": "Helsinki",
+   "country": "Finland",
+   "lat": 60.17,
+   "lng": 24.935,
+   "visits": 1
+  },
+  {
+   "city": "Hiroshima",
+   "country": "Japan",
+   "lat": 34.4,
+   "lng": 132.45,
+   "visits": 1
+  },
+  {
+   "city": "Homestead",
+   "country": "United States",
+   "lat": 25.469,
+   "lng": -80.478,
+   "visits": 1
+  },
+  {
+   "city": "Horn Lake",
+   "country": "United States",
+   "lat": 34.955,
+   "lng": -90.035,
+   "visits": 1
+  },
+  {
+   "city": "Huntsville",
+   "country": "United States",
+   "lat": 34.73,
+   "lng": -86.586,
+   "visits": 1
+  },
+  {
+   "city": "Igarassu",
+   "country": "Brazil",
+   "lat": -7.834,
+   "lng": -34.906,
+   "visits": 1
+  },
+  {
+   "city": "Ipoh",
+   "country": "Malaysia",
+   "lat": 4.584,
+   "lng": 101.083,
+   "visits": 1
+  },
+  {
+   "city": "Irvine",
+   "country": "United States",
+   "lat": 33.669,
+   "lng": -117.823,
+   "visits": 1
+  },
+  {
+   "city": "Irving",
+   "country": "United States",
+   "lat": 32.814,
+   "lng": -96.949,
+   "visits": 1
+  },
+  {
+   "city": "Iskenderun",
+   "country": "Türkiye",
+   "lat": 36.587,
+   "lng": 36.173,
+   "visits": 1
+  },
+  {
+   "city": "Ithaca",
+   "country": "United States",
+   "lat": 42.441,
+   "lng": -76.497,
+   "visits": 1
+  },
+  {
+   "city": "Jaboatao dos Guararapes",
+   "country": "Brazil",
+   "lat": -8.113,
+   "lng": -35.015,
+   "visits": 1
+  },
+  {
+   "city": "Jacksonville",
+   "country": "United States",
+   "lat": 30.332,
+   "lng": -81.656,
+   "visits": 1
+  },
+  {
+   "city": "Jalandhar",
+   "country": "India",
+   "lat": 31.326,
+   "lng": 75.579,
+   "visits": 1
+  },
+  {
+   "city": "Jamnagar",
+   "country": "India",
+   "lat": 22.473,
+   "lng": 70.067,
+   "visits": 1
+  },
+  {
+   "city": "Jamundi",
+   "country": "Colombia",
+   "lat": 3.262,
+   "lng": -76.54,
+   "visits": 1
+  },
+  {
+   "city": "Jasper",
+   "country": "United States",
+   "lat": 38.391,
+   "lng": -86.931,
+   "visits": 1
+  },
+  {
+   "city": "Jaunpur",
+   "country": "India",
+   "lat": 25.754,
+   "lng": 82.687,
+   "visits": 1
+  },
+  {
+   "city": "Jodhpur",
+   "country": "India",
+   "lat": 26.268,
+   "lng": 73.006,
+   "visits": 1
+  },
+  {
+   "city": "Jorhat",
+   "country": "India",
+   "lat": 26.758,
+   "lng": 94.203,
+   "visits": 1
+  },
+  {
+   "city": "Kadapa",
+   "country": "India",
+   "lat": 14.48,
+   "lng": 78.823,
+   "visits": 1
+  },
+  {
+   "city": "Karlsruhe",
+   "country": "Germany",
+   "lat": 49.009,
+   "lng": 8.404,
+   "visits": 1
+  },
+  {
+   "city": "Karnal",
+   "country": "India",
+   "lat": 29.692,
+   "lng": 76.984,
+   "visits": 1
+  },
+  {
+   "city": "Karur",
+   "country": "India",
+   "lat": 10.958,
+   "lng": 78.081,
+   "visits": 1
+  },
+  {
+   "city": "Katsushika City",
+   "country": "Japan",
+   "lat": 35.733,
+   "lng": 139.85,
+   "visits": 1
+  },
+  {
+   "city": "Keene",
+   "country": "United States",
+   "lat": 42.934,
+   "lng": -72.278,
+   "visits": 1
+  },
+  {
+   "city": "Khanna",
+   "country": "India",
+   "lat": 30.705,
+   "lng": 76.222,
+   "visits": 1
+  },
+  {
+   "city": "Kharagpur",
+   "country": "India",
+   "lat": 22.34,
+   "lng": 87.325,
+   "visits": 1
+  },
+  {
+   "city": "Khatauli",
+   "country": "India",
+   "lat": 29.278,
+   "lng": 77.733,
+   "visits": 1
+  },
+  {
+   "city": "Kochi",
+   "country": "India",
+   "lat": 9.94,
+   "lng": 76.26,
+   "visits": 1
+  },
+  {
+   "city": "Kolhapur",
+   "country": "India",
+   "lat": 16.696,
+   "lng": 74.232,
+   "visits": 1
+  },
+  {
+   "city": "Korba",
+   "country": "India",
+   "lat": 22.346,
+   "lng": 82.696,
+   "visits": 1
+  },
+  {
+   "city": "Koto City",
+   "country": "Japan",
+   "lat": 32.779,
+   "lng": 130.745,
+   "visits": 1
+  },
+  {
+   "city": "Kyiv",
+   "country": "Ukraine",
+   "lat": 50.455,
+   "lng": 30.524,
+   "visits": 1
+  },
+  {
+   "city": "Langfang",
+   "country": "China",
+   "lat": 39.521,
+   "lng": 116.715,
+   "visits": 1
+  },
+  {
+   "city": "Lappeenranta",
+   "country": "Finland",
+   "lat": 61.059,
+   "lng": 28.189,
+   "visits": 1
+  },
+  {
+   "city": "Leander",
+   "country": "United States",
+   "lat": 30.579,
+   "lng": -97.853,
+   "visits": 1
+  },
+  {
+   "city": "Lhasa",
+   "country": "China",
+   "lat": 29.65,
+   "lng": 91.1,
+   "visits": 1
+  },
+  {
+   "city": "Lille",
+   "country": "France",
+   "lat": 50.634,
+   "lng": 3.055,
+   "visits": 1
+  },
+  {
+   "city": "Lilongwe",
+   "country": "Malawi",
+   "lat": -13.967,
+   "lng": 33.787,
+   "visits": 1
+  },
+  {
+   "city": "Live Oak",
+   "country": "United States",
+   "lat": 36.984,
+   "lng": -121.981,
+   "visits": 1
+  },
+  {
+   "city": "Los Gatos",
+   "country": "United States",
+   "lat": 37.227,
+   "lng": -121.975,
+   "visits": 1
+  },
+  {
+   "city": "Loveland",
+   "country": "United States",
+   "lat": 40.398,
+   "lng": -105.075,
+   "visits": 1
+  },
+  {
+   "city": "Luoyang",
+   "country": "China",
+   "lat": 34.673,
+   "lng": 112.437,
+   "visits": 1
+  },
+  {
+   "city": "Maanshan",
+   "country": "China",
+   "lat": 31.686,
+   "lng": 118.51,
+   "visits": 1
+  },
+  {
+   "city": "Madrid",
+   "country": "Spain",
+   "lat": 40.416,
+   "lng": -3.703,
+   "visits": 1
+  },
+  {
+   "city": "Mairinque",
+   "country": "Brazil",
+   "lat": -23.546,
+   "lng": -47.183,
+   "visits": 1
+  },
+  {
+   "city": "Manaus",
+   "country": "Brazil",
+   "lat": -3.102,
+   "lng": -60.025,
+   "visits": 1
+  },
+  {
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "lat": 53.481,
+   "lng": -2.237,
+   "visits": 1
+  },
+  {
+   "city": "Maoming",
+   "country": "China",
+   "lat": 21.666,
+   "lng": 110.914,
+   "visits": 1
+  },
+  {
+   "city": "Maracay",
+   "country": "Venezuela",
+   "lat": 10.25,
+   "lng": -67.595,
+   "visits": 1
+  },
+  {
+   "city": "Marinette",
+   "country": "United States",
+   "lat": 33.598,
+   "lng": -112.272,
+   "visits": 1
+  },
+  {
+   "city": "Maudaha",
+   "country": "India",
+   "lat": 25.683,
+   "lng": 80.114,
+   "visits": 1
+  },
+  {
+   "city": "Medford",
+   "country": "United States",
+   "lat": 42.327,
+   "lng": -122.876,
+   "visits": 1
+  },
+  {
+   "city": "Meerut",
+   "country": "India",
+   "lat": 28.98,
+   "lng": 77.706,
+   "visits": 1
+  },
+  {
+   "city": "Melbourne",
+   "country": "Australia",
+   "lat": -37.814,
+   "lng": 144.963,
+   "visits": 1
+  },
+  {
+   "city": "Mexico City",
+   "country": "Mexico",
+   "lat": 19.428,
+   "lng": -99.128,
+   "visits": 1
+  },
+  {
+   "city": "Millbrae",
+   "country": "United States",
+   "lat": 37.599,
+   "lng": -122.387,
+   "visits": 1
+  },
+  {
+   "city": "Milpitas",
+   "country": "United States",
+   "lat": 37.428,
+   "lng": -121.907,
+   "visits": 1
+  },
+  {
+   "city": "Milton Keynes",
+   "country": "United Kingdom",
+   "lat": 52.042,
+   "lng": -0.756,
+   "visits": 1
+  },
+  {
+   "city": "Minato City",
+   "country": "Japan",
+   "lat": 35.658,
+   "lng": 139.751,
+   "visits": 1
+  },
+  {
+   "city": "Mission Viejo",
+   "country": "United States",
+   "lat": 33.6,
+   "lng": -117.672,
+   "visits": 1
+  },
+  {
+   "city": "Monroeville",
+   "country": "United States",
+   "lat": 40.421,
+   "lng": -79.788,
+   "visits": 1
+  },
+  {
+   "city": "Montevideo",
+   "country": "Uruguay",
+   "lat": -34.903,
+   "lng": -56.188,
+   "visits": 1
+  },
+  {
+   "city": "Mysuru",
+   "country": "India",
+   "lat": 12.298,
+   "lng": 76.639,
+   "visits": 1
+  },
+  {
+   "city": "Naaldwijk",
+   "country": "Netherlands",
+   "lat": 51.994,
+   "lng": 4.21,
+   "visits": 1
+  },
+  {
+   "city": "Nagercoil",
+   "country": "India",
+   "lat": 8.179,
+   "lng": 77.432,
+   "visits": 1
+  },
+  {
+   "city": "Nairobi",
+   "country": "Kenya",
+   "lat": -1.283,
+   "lng": 36.817,
+   "visits": 1
+  },
+  {
+   "city": "Nanchong",
+   "country": "China",
+   "lat": 30.795,
+   "lng": 106.085,
+   "visits": 1
+  },
+  {
+   "city": "Nantong",
+   "country": "China",
+   "lat": 32.03,
+   "lng": 120.875,
+   "visits": 1
+  },
+  {
+   "city": "Nashik",
+   "country": "India",
+   "lat": 19.997,
+   "lng": 73.791,
+   "visits": 1
+  },
+  {
+   "city": "Nashville",
+   "country": "United States",
+   "lat": 36.166,
+   "lng": -86.784,
+   "visits": 1
+  },
+  {
+   "city": "Navsari",
+   "country": "India",
+   "lat": 20.942,
+   "lng": 72.925,
+   "visits": 1
+  },
+  {
+   "city": "New Bedford",
+   "country": "United States",
+   "lat": 41.635,
+   "lng": -70.927,
+   "visits": 1
+  },
+  {
+   "city": "New Haven",
+   "country": "United States",
+   "lat": 41.308,
+   "lng": -72.928,
+   "visits": 1
+  },
+  {
+   "city": "Nizhny Novgorod",
+   "country": "Russia",
+   "lat": 56.329,
+   "lng": 44.002,
+   "visits": 1
+  },
+  {
+   "city": "North Bergen",
+   "country": "United States",
+   "lat": 40.804,
+   "lng": -74.012,
+   "visits": 1
+  },
+  {
+   "city": "North Richland Hills",
+   "country": "United States",
+   "lat": 32.834,
+   "lng": -97.229,
+   "visits": 1
+  },
+  {
+   "city": "Norwalk",
+   "country": "United States",
+   "lat": 33.902,
+   "lng": -118.082,
+   "visits": 1
+  },
+  {
+   "city": "Oklahoma City",
+   "country": "United States",
+   "lat": 35.468,
+   "lng": -97.516,
+   "visits": 1
+  },
+  {
+   "city": "Osaka",
+   "country": "Japan",
+   "lat": 34.694,
+   "lng": 135.501,
+   "visits": 1
+  },
+  {
+   "city": "Ota City",
+   "country": "Japan",
+   "lat": 35.561,
+   "lng": 139.716,
+   "visits": 1
+  },
+  {
+   "city": "Pandharpur",
+   "country": "India",
+   "lat": 17.679,
+   "lng": 75.331,
+   "visits": 1
+  },
+  {
+   "city": "Park Ridge",
+   "country": "United States",
+   "lat": 42.011,
+   "lng": -87.841,
+   "visits": 1
+  },
+  {
+   "city": "Pasig",
+   "country": "Philippines",
+   "lat": 14.587,
+   "lng": 121.061,
+   "visits": 1
+  },
+  {
+   "city": "Petaluma",
+   "country": "United States",
+   "lat": 38.232,
+   "lng": -122.637,
+   "visits": 1
+  },
+  {
+   "city": "Petersburg",
+   "country": "United States",
+   "lat": 37.228,
+   "lng": -77.402,
+   "visits": 1
+  },
+  {
+   "city": "Phulera",
+   "country": "India",
+   "lat": 26.874,
+   "lng": 75.242,
+   "visits": 1
+  },
+  {
+   "city": "Pilani",
+   "country": "India",
+   "lat": 28.367,
+   "lng": 75.604,
+   "visits": 1
+  },
+  {
+   "city": "Piscataway",
+   "country": "United States",
+   "lat": 40.499,
+   "lng": -74.399,
+   "visits": 1
+  },
+  {
+   "city": "Plymouth",
+   "country": "United States",
+   "lat": 45.011,
+   "lng": -93.456,
+   "visits": 1
+  },
+  {
+   "city": "Portland",
+   "country": "United States",
+   "lat": 45.523,
+   "lng": -122.676,
+   "visits": 1
+  },
+  {
+   "city": "Porto Alegre",
+   "country": "Brazil",
+   "lat": -30.033,
+   "lng": -51.23,
+   "visits": 1
+  },
+  {
+   "city": "Portsmouth",
+   "country": "United States",
+   "lat": 36.835,
+   "lng": -76.298,
+   "visits": 1
+  },
+  {
+   "city": "Potsdam",
+   "country": "Germany",
+   "lat": 52.399,
+   "lng": 13.066,
+   "visits": 1
+  },
+  {
+   "city": "Prague",
+   "country": "Czechia",
+   "lat": 50.088,
+   "lng": 14.421,
+   "visits": 1
+  },
+  {
+   "city": "Putian",
+   "country": "China",
+   "lat": 25.439,
+   "lng": 119.01,
+   "visits": 1
+  },
+  {
+   "city": "Quebec City",
+   "country": "Canada",
+   "lat": 46.812,
+   "lng": -71.215,
+   "visits": 1
+  },
+  {
+   "city": "Quetta",
+   "country": "Pakistan",
+   "lat": 30.184,
+   "lng": 67.001,
+   "visits": 1
+  },
+  {
+   "city": "Quito",
+   "country": "Ecuador",
+   "lat": -0.23,
+   "lng": -78.525,
+   "visits": 1
+  },
+  {
+   "city": "Ragusa",
+   "country": "Italy",
+   "lat": 36.926,
+   "lng": 14.724,
+   "visits": 1
+  },
+  {
+   "city": "Rajamahendravaram",
+   "country": "India",
+   "lat": 17.005,
+   "lng": 81.778,
+   "visits": 1
+  },
+  {
+   "city": "Richardson",
+   "country": "United States",
+   "lat": 32.948,
+   "lng": -96.73,
+   "visits": 1
+  },
+  {
+   "city": "Richmond",
+   "country": "Canada",
+   "lat": 49.17,
+   "lng": -123.137,
+   "visits": 1
+  },
+  {
+   "city": "Richmond Hill",
+   "country": "United States",
+   "lat": 40.7,
+   "lng": -73.831,
+   "visits": 1
+  },
+  {
+   "city": "Riga",
+   "country": "Latvia",
+   "lat": 56.946,
+   "lng": 24.106,
+   "visits": 1
+  },
+  {
+   "city": "Rio de Janeiro",
+   "country": "Brazil",
+   "lat": -22.906,
+   "lng": -43.182,
+   "visits": 1
+  },
+  {
+   "city": "Rishikesh",
+   "country": "India",
+   "lat": 30.108,
+   "lng": 78.293,
+   "visits": 1
+  },
+  {
+   "city": "Rohtak",
+   "country": "India",
+   "lat": 28.894,
+   "lng": 76.589,
+   "visits": 1
+  },
+  {
+   "city": "Rome",
+   "country": "Italy",
+   "lat": 41.892,
+   "lng": 12.511,
+   "visits": 1
+  },
+  {
+   "city": "Roorkee",
+   "country": "India",
+   "lat": 29.866,
+   "lng": 77.891,
+   "visits": 1
+  },
+  {
+   "city": "Sale",
+   "country": "Morocco",
+   "lat": 34.053,
+   "lng": -6.798,
+   "visits": 1
+  },
+  {
+   "city": "Salt Lake City",
+   "country": "United States",
+   "lat": 40.761,
+   "lng": -111.891,
+   "visits": 1
+  },
+  {
+   "city": "San Bernardino",
+   "country": "United States",
+   "lat": 34.108,
+   "lng": -117.29,
+   "visits": 1
+  },
+  {
+   "city": "San Ignacio de Velasco",
+   "country": "Bolivia",
+   "lat": -16.378,
+   "lng": -60.965,
+   "visits": 1
+  },
+  {
+   "city": "San Mateo",
+   "country": "United States",
+   "lat": 37.563,
+   "lng": -122.326,
+   "visits": 1
+  },
+  {
+   "city": "Sandusky",
+   "country": "United States",
+   "lat": 41.449,
+   "lng": -82.708,
+   "visits": 1
+  },
+  {
+   "city": "Sandy Springs",
+   "country": "United States",
+   "lat": 33.924,
+   "lng": -84.379,
+   "visits": 1
+  },
+  {
+   "city": "Sant Cugat del Valles",
+   "country": "Spain",
+   "lat": 41.471,
+   "lng": 2.086,
+   "visits": 1
+  },
+  {
+   "city": "Santa Ana",
+   "country": "United States",
+   "lat": 33.746,
+   "lng": -117.868,
+   "visits": 1
+  },
+  {
+   "city": "Santa Cruz De La Sierra",
+   "country": "Bolivia",
+   "lat": -17.786,
+   "lng": -63.181,
+   "visits": 1
+  },
+  {
+   "city": "Sao Joao da Madeira",
+   "country": "Portugal",
+   "lat": 40.901,
+   "lng": -8.49,
+   "visits": 1
+  },
+  {
+   "city": "Sao Paulo",
+   "country": "Brazil",
+   "lat": -23.547,
+   "lng": -46.636,
+   "visits": 1
+  },
+  {
+   "city": "Sari",
+   "country": "Iran",
+   "lat": 36.563,
+   "lng": 53.06,
+   "visits": 1
+  },
+  {
+   "city": "Savannah",
+   "country": "United States",
+   "lat": 32.084,
+   "lng": -81.1,
+   "visits": 1
+  },
+  {
+   "city": "SeaTac",
+   "country": "United States",
+   "lat": 47.448,
+   "lng": -122.292,
+   "visits": 1
+  },
+  {
+   "city": "Secaucus",
+   "country": "United States",
+   "lat": 40.79,
+   "lng": -74.057,
+   "visits": 1
+  },
+  {
+   "city": "Seongnam-si",
+   "country": "South Korea",
+   "lat": 37.439,
+   "lng": 127.138,
+   "visits": 1
+  },
+  {
+   "city": "Setauket- East Setauket",
+   "country": "United States",
+   "lat": 40.931,
+   "lng": -73.102,
+   "visits": 1
+  },
+  {
+   "city": "Sete Lagoas",
+   "country": "Brazil",
+   "lat": -19.466,
+   "lng": -44.247,
+   "visits": 1
+  },
+  {
+   "city": "Shijiazhuang",
+   "country": "China",
+   "lat": 38.041,
+   "lng": 114.479,
+   "visits": 1
+  },
+  {
+   "city": "Shinagawa City",
+   "country": "Japan",
+   "lat": 33.636,
+   "lng": 133.006,
+   "visits": 1
+  },
+  {
+   "city": "Somerville",
+   "country": "United States",
+   "lat": 42.388,
+   "lng": -71.1,
+   "visits": 1
+  },
+  {
+   "city": "South Valley",
+   "country": "United States",
+   "lat": 35.01,
+   "lng": -106.678,
+   "visits": 1
+  },
+  {
+   "city": "Spokane Valley",
+   "country": "United States",
+   "lat": 47.673,
+   "lng": -117.239,
+   "visits": 1
+  },
+  {
+   "city": "Springfield",
+   "country": "United States",
+   "lat": 37.215,
+   "lng": -93.298,
+   "visits": 1
+  },
+  {
+   "city": "Stockton",
+   "country": "United States",
+   "lat": 37.958,
+   "lng": -121.291,
+   "visits": 1
+  },
+  {
+   "city": "Suffolk",
+   "country": "United States",
+   "lat": 36.728,
+   "lng": -76.585,
+   "visits": 1
+  },
+  {
+   "city": "Syracuse",
+   "country": "United States",
+   "lat": 43.048,
+   "lng": -76.147,
+   "visits": 1
+  },
+  {
+   "city": "Tallinn",
+   "country": "Estonia",
+   "lat": 59.437,
+   "lng": 24.754,
+   "visits": 1
+  },
+  {
+   "city": "Tartu",
+   "country": "Estonia",
+   "lat": 58.381,
+   "lng": 26.725,
+   "visits": 1
+  },
+  {
+   "city": "Tehran",
+   "country": "Iran",
+   "lat": 35.694,
+   "lng": 51.422,
+   "visits": 1
+  },
+  {
+   "city": "Tewksbury",
+   "country": "United States",
+   "lat": 42.611,
+   "lng": -71.234,
+   "visits": 1
+  },
+  {
+   "city": "Tezpur",
+   "country": "India",
+   "lat": 26.633,
+   "lng": 92.8,
+   "visits": 1
+  },
+  {
+   "city": "Thane",
+   "country": "India",
+   "lat": 19.197,
+   "lng": 72.964,
+   "visits": 1
+  },
+  {
+   "city": "The Dalles",
+   "country": "United States",
+   "lat": 45.595,
+   "lng": -121.179,
+   "visits": 1
+  },
+  {
+   "city": "Tirana",
+   "country": "Albania",
+   "lat": 41.327,
+   "lng": 19.819,
+   "visits": 1
+  },
+  {
+   "city": "Tirunelveli",
+   "country": "India",
+   "lat": 8.727,
+   "lng": 77.684,
+   "visits": 1
+  },
+  {
+   "city": "Tongi",
+   "country": "Bangladesh",
+   "lat": 23.892,
+   "lng": 90.402,
+   "visits": 1
+  },
+  {
+   "city": "Troy",
+   "country": "United States",
+   "lat": 42.606,
+   "lng": -83.15,
+   "visits": 1
+  },
+  {
+   "city": "Trujillo",
+   "country": "Peru",
+   "lat": -8.116,
+   "lng": -79.03,
+   "visits": 1
+  },
+  {
+   "city": "Tunis",
+   "country": "Tunisia",
+   "lat": 36.819,
+   "lng": 10.166,
+   "visits": 1
+  },
+  {
+   "city": "Tysons",
+   "country": "United States",
+   "lat": 38.919,
+   "lng": -77.231,
+   "visits": 1
+  },
+  {
+   "city": "Ulm",
+   "country": "Germany",
+   "lat": 48.398,
+   "lng": 9.992,
+   "visits": 1
+  },
+  {
+   "city": "Ulsan",
+   "country": "South Korea",
+   "lat": 35.539,
+   "lng": 129.312,
+   "visits": 1
+  },
+  {
+   "city": "Vancouver",
+   "country": "Canada",
+   "lat": 49.25,
+   "lng": -123.119,
+   "visits": 1
+  },
+  {
+   "city": "Vellore",
+   "country": "India",
+   "lat": 12.918,
+   "lng": 79.133,
+   "visits": 1
+  },
+  {
+   "city": "Vijayawada",
+   "country": "India",
+   "lat": 16.507,
+   "lng": 80.647,
+   "visits": 1
+  },
+  {
+   "city": "Virginia Beach",
+   "country": "United States",
+   "lat": 36.853,
+   "lng": -75.978,
+   "visits": 1
+  },
+  {
+   "city": "Visnagar",
+   "country": "India",
+   "lat": 23.699,
+   "lng": 72.552,
+   "visits": 1
+  },
+  {
+   "city": "Votorantim",
+   "country": "Brazil",
+   "lat": -23.547,
+   "lng": -47.438,
+   "visits": 1
+  },
+  {
+   "city": "Walnut Creek",
+   "country": "United States",
+   "lat": 37.906,
+   "lng": -122.065,
+   "visits": 1
+  },
+  {
+   "city": "Waterloo",
+   "country": "Canada",
+   "lat": 43.467,
+   "lng": -80.516,
+   "visits": 1
+  },
+  {
+   "city": "Weatherford",
+   "country": "United States",
+   "lat": 32.759,
+   "lng": -97.797,
+   "visits": 1
+  },
+  {
+   "city": "West Palm Beach",
+   "country": "United States",
+   "lat": 26.715,
+   "lng": -80.053,
+   "visits": 1
+  },
+  {
+   "city": "Westchester",
+   "country": "United States",
+   "lat": 25.755,
+   "lng": -80.327,
+   "visits": 1
+  },
+  {
+   "city": "Wheeling",
+   "country": "United States",
+   "lat": 42.139,
+   "lng": -87.929,
+   "visits": 1
+  },
+  {
+   "city": "Wuhu",
+   "country": "China",
+   "lat": 31.353,
+   "lng": 118.429,
+   "visits": 1
+  },
+  {
+   "city": "Zhoushan",
+   "country": "China",
+   "lat": 29.989,
+   "lng": 122.205,
+   "visits": 1
+  }
+ ]
 }
