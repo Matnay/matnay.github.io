@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "since": "2015-08-14",
- "total_visits": 5006,
+ "total_visits": 5013,
  "countries": 64,
- "unplaced_visits": 1583,
+ "unplaced_visits": 1584,
  "points": [
   {
    "city": "Atlanta",
@@ -17,7 +17,7 @@
    "country": "United States",
    "lat": 47.606,
    "lng": -122.332,
-   "visits": 193
+   "visits": 199
   },
   {
    "city": "Singapore",
