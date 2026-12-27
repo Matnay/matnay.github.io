@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "since": "2015-08-14",
- "total_visits": 5019,
+ "total_visits": 5024,
  "countries": 64,
  "unplaced_visits": 1586,
  "points": [
@@ -17,7 +17,7 @@
    "country": "United States",
    "lat": 47.606,
    "lng": -122.332,
-   "visits": 203
+   "visits": 207
   },
   {
    "city": "Singapore",
@@ -769,6 +769,13 @@
    "visits": 5
   },
   {
+   "city": "Waukesha",
+   "country": "United States",
+   "lat": 43.012,
+   "lng": -88.231,
+   "visits": 5
+  },
+  {
    "city": "Wuxi",
    "country": "China",
    "lat": 31.569,
@@ -955,13 +962,6 @@
    "country": "India",
    "lat": 22.299,
    "lng": 73.208,
-   "visits": 4
-  },
-  {
-   "city": "Waukesha",
-   "country": "United States",
-   "lat": 43.012,
-   "lng": -88.231,
    "visits": 4
   },
   {
