@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "since": "2015-08-14",
- "total_visits": 5024,
+ "total_visits": 5033,
  "countries": 64,
- "unplaced_visits": 1586,
+ "unplaced_visits": 1591,
  "points": [
   {
    "city": "Atlanta",
@@ -335,6 +335,13 @@
    "visits": 15
   },
   {
+   "city": "Puteaux",
+   "country": "France",
+   "lat": 48.883,
+   "lng": 2.239,
+   "visits": 14
+  },
+  {
    "city": "Austin",
    "country": "United States",
    "lat": 30.267,
@@ -367,13 +374,6 @@
    "country": "India",
    "lat": 28.58,
    "lng": 77.33,
-   "visits": 13
-  },
-  {
-   "city": "Puteaux",
-   "country": "France",
-   "lat": 48.883,
-   "lng": 2.239,
    "visits": 13
   },
   {
@@ -657,6 +657,13 @@
    "visits": 6
   },
   {
+   "city": "Bhopal",
+   "country": "India",
+   "lat": 23.255,
+   "lng": 77.403,
+   "visits": 5
+  },
+  {
    "city": "Changsha",
    "country": "China",
    "lat": 28.199,
@@ -794,13 +801,6 @@
    "country": "United States",
    "lat": 47.61,
    "lng": -122.201,
-   "visits": 4
-  },
-  {
-   "city": "Bhopal",
-   "country": "India",
-   "lat": 23.255,
-   "lng": 77.403,
    "visits": 4
   },
   {
@@ -1330,6 +1330,13 @@
   },
   {
    "city": "Frankfurt",
+   "country": "Germany",
+   "lat": 50.116,
+   "lng": 8.684,
+   "visits": 2
+  },
+  {
+   "city": "Frankfurt am Main",
    "country": "Germany",
    "lat": 50.116,
    "lng": 8.684,
@@ -2061,13 +2068,6 @@
    "country": "China",
    "lat": 23.027,
    "lng": 113.131,
-   "visits": 1
-  },
-  {
-   "city": "Frankfurt am Main",
-   "country": "Germany",
-   "lat": 50.116,
-   "lng": 8.684,
    "visits": 1
   },
   {
@@ -2978,6 +2978,13 @@
    "country": "United States",
    "lat": 40.761,
    "lng": -111.891,
+   "visits": 1
+  },
+  {
+   "city": "Samsun",
+   "country": "Türkiye",
+   "lat": 41.28,
+   "lng": 36.336,
    "visits": 1
   },
   {
