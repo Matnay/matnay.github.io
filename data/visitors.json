@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "since": "2015-08-14",
- "total_visits": 5033,
+ "total_visits": 5044,
  "countries": 64,
- "unplaced_visits": 1591,
+ "unplaced_visits": 1596,
  "points": [
   {
    "city": "Atlanta",
@@ -328,18 +328,18 @@
    "visits": 15
   },
   {
+   "city": "Puteaux",
+   "country": "France",
+   "lat": 48.883,
+   "lng": 2.239,
+   "visits": 15
+  },
+  {
    "city": "San Diego",
    "country": "United States",
    "lat": 32.716,
    "lng": -117.165,
    "visits": 15
-  },
-  {
-   "city": "Puteaux",
-   "country": "France",
-   "lat": 48.883,
-   "lng": 2.239,
-   "visits": 14
   },
   {
    "city": "Austin",
@@ -636,6 +636,13 @@
    "visits": 6
   },
   {
+   "city": "Mobile",
+   "country": "United States",
+   "lat": 30.694,
+   "lng": -88.043,
+   "visits": 6
+  },
+  {
    "city": "New Delhi",
    "country": "India",
    "lat": 28.621,
@@ -654,6 +661,13 @@
    "country": "India",
    "lat": 17.68,
    "lng": 83.202,
+   "visits": 6
+  },
+  {
+   "city": "Waukesha",
+   "country": "United States",
+   "lat": 43.012,
+   "lng": -88.231,
    "visits": 6
   },
   {
@@ -713,13 +727,6 @@
    "visits": 5
   },
   {
-   "city": "Mobile",
-   "country": "United States",
-   "lat": 30.694,
-   "lng": -88.043,
-   "visits": 5
-  },
-  {
    "city": "Ningbo",
    "country": "China",
    "lat": 29.878,
@@ -773,13 +780,6 @@
    "country": "United States",
    "lat": 40.111,
    "lng": -88.207,
-   "visits": 5
-  },
-  {
-   "city": "Waukesha",
-   "country": "United States",
-   "lat": 43.012,
-   "lng": -88.231,
    "visits": 5
   },
   {
@@ -1208,6 +1208,13 @@
    "lat": 21.234,
    "lng": 110.387,
    "visits": 3
+  },
+  {
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "lat": 24.451,
+   "lng": 54.397,
+   "visits": 2
   },
   {
    "city": "Agra",
@@ -1648,13 +1655,6 @@
    "country": "United Kingdom",
    "lat": 57.144,
    "lng": -2.098,
-   "visits": 1
-  },
-  {
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "lat": 24.451,
-   "lng": 54.397,
    "visits": 1
   },
   {
@@ -2747,6 +2747,20 @@
    "country": "United States",
    "lat": 35.468,
    "lng": -97.516,
+   "visits": 1
+  },
+  {
+   "city": "Olympia",
+   "country": "United States",
+   "lat": 47.045,
+   "lng": -122.902,
+   "visits": 1
+  },
+  {
+   "city": "Oruro",
+   "country": "Bolivia",
+   "lat": -17.972,
+   "lng": -67.093,
    "visits": 1
   },
   {
