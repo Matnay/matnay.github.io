@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "since": "2015-08-14",
- "total_visits": 5044,
- "countries": 64,
- "unplaced_visits": 1596,
+ "total_visits": 5054,
+ "countries": 65,
+ "unplaced_visits": 1597,
  "points": [
   {
    "city": "Atlanta",
@@ -206,7 +206,7 @@
    "country": "India",
    "lat": 17.384,
    "lng": 78.456,
-   "visits": 24
+   "visits": 25
   },
   {
    "city": "Moses Lake",
@@ -321,17 +321,17 @@
    "visits": 16
   },
   {
-   "city": "Jaipur",
-   "country": "India",
-   "lat": 26.92,
-   "lng": 75.788,
-   "visits": 15
-  },
-  {
    "city": "Puteaux",
    "country": "France",
    "lat": 48.883,
    "lng": 2.239,
+   "visits": 16
+  },
+  {
+   "city": "Jaipur",
+   "country": "India",
+   "lat": 26.92,
+   "lng": 75.788,
    "visits": 15
   },
   {
@@ -580,6 +580,13 @@
    "visits": 7
   },
   {
+   "city": "Mobile",
+   "country": "United States",
+   "lat": 30.694,
+   "lng": -88.043,
+   "visits": 7
+  },
+  {
    "city": "Nagpur",
    "country": "India",
    "lat": 21.146,
@@ -598,6 +605,13 @@
    "country": "United States",
    "lat": 38.895,
    "lng": -77.036,
+   "visits": 7
+  },
+  {
+   "city": "Waukesha",
+   "country": "United States",
+   "lat": 43.012,
+   "lng": -88.231,
    "visits": 7
   },
   {
@@ -636,13 +650,6 @@
    "visits": 6
   },
   {
-   "city": "Mobile",
-   "country": "United States",
-   "lat": 30.694,
-   "lng": -88.043,
-   "visits": 6
-  },
-  {
    "city": "New Delhi",
    "country": "India",
    "lat": 28.621,
@@ -664,10 +671,10 @@
    "visits": 6
   },
   {
-   "city": "Waukesha",
-   "country": "United States",
-   "lat": 43.012,
-   "lng": -88.231,
+   "city": "Zurich",
+   "country": "Switzerland",
+   "lat": 47.367,
+   "lng": 8.55,
    "visits": 6
   },
   {
@@ -787,13 +794,6 @@
    "country": "China",
    "lat": 31.569,
    "lng": 120.289,
-   "visits": 5
-  },
-  {
-   "city": "Zurich",
-   "country": "Switzerland",
-   "lat": 47.367,
-   "lng": 8.55,
    "visits": 5
   },
   {
@@ -2064,6 +2064,13 @@
    "visits": 1
   },
   {
+   "city": "Fortaleza",
+   "country": "Brazil",
+   "lat": -3.717,
+   "lng": -38.543,
+   "visits": 1
+  },
+  {
    "city": "Foshan",
    "country": "China",
    "lat": 23.027,
@@ -2082,6 +2089,13 @@
    "country": "United States",
    "lat": 30.111,
    "lng": -81.642,
+   "visits": 1
+  },
+  {
+   "city": "Fukaya",
+   "country": "Japan",
+   "lat": 36.2,
+   "lng": 139.283,
    "visits": 1
   },
   {
@@ -2110,6 +2124,13 @@
    "country": "India",
    "lat": 27.326,
    "lng": 88.612,
+   "visits": 1
+  },
+  {
+   "city": "Garupa",
+   "country": "Argentina",
+   "lat": -27.483,
+   "lng": -55.829,
    "visits": 1
   },
   {
@@ -3146,6 +3167,13 @@
    "country": "United States",
    "lat": 35.01,
    "lng": -106.678,
+   "visits": 1
+  },
+  {
+   "city": "Soweto",
+   "country": "South Africa",
+   "lat": -26.268,
+   "lng": 27.858,
    "visits": 1
   },
   {
