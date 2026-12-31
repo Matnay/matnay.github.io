@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "since": "2015-08-14",
- "total_visits": 5054,
+ "total_visits": 5064,
  "countries": 65,
- "unplaced_visits": 1597,
+ "unplaced_visits": 1600,
  "points": [
   {
    "city": "Atlanta",
@@ -482,6 +482,13 @@
    "visits": 10
   },
   {
+   "city": "Waukesha",
+   "country": "United States",
+   "lat": 43.012,
+   "lng": -88.231,
+   "visits": 10
+  },
+  {
    "city": "Changchun",
    "country": "China",
    "lat": 43.88,
@@ -538,6 +545,13 @@
    "visits": 8
   },
   {
+   "city": "Mobile",
+   "country": "United States",
+   "lat": 30.694,
+   "lng": -88.043,
+   "visits": 8
+  },
+  {
    "city": "Zhuhai",
    "country": "China",
    "lat": 22.277,
@@ -580,13 +594,6 @@
    "visits": 7
   },
   {
-   "city": "Mobile",
-   "country": "United States",
-   "lat": 30.694,
-   "lng": -88.043,
-   "visits": 7
-  },
-  {
    "city": "Nagpur",
    "country": "India",
    "lat": 21.146,
@@ -605,13 +612,6 @@
    "country": "United States",
    "lat": 38.895,
    "lng": -77.036,
-   "visits": 7
-  },
-  {
-   "city": "Waukesha",
-   "country": "United States",
-   "lat": 43.012,
-   "lng": -88.231,
    "visits": 7
   },
   {
@@ -2057,6 +2057,13 @@
    "visits": 1
   },
   {
+   "city": "Fazenda Rio Grande",
+   "country": "Brazil",
+   "lat": -25.657,
+   "lng": -49.308,
+   "visits": 1
+  },
+  {
    "city": "Fort Smith",
    "country": "United States",
    "lat": 35.386,
@@ -2176,6 +2183,13 @@
    "visits": 1
   },
   {
+   "city": "Gwangju",
+   "country": "South Korea",
+   "lat": 35.155,
+   "lng": 126.916,
+   "visits": 1
+  },
+  {
    "city": "Haifa",
    "country": "Israel",
    "lat": 32.813,
@@ -2222,6 +2236,13 @@
    "country": "Japan",
    "lat": 34.4,
    "lng": 132.45,
+   "visits": 1
+  },
+  {
+   "city": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "lat": 10.823,
+   "lng": 106.63,
    "visits": 1
   },
   {
