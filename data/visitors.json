@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "since": "2015-08-14",
- "total_visits": 5064,
+ "total_visits": 5071,
  "countries": 65,
- "unplaced_visits": 1600,
+ "unplaced_visits": 1603,
  "points": [
   {
    "city": "Atlanta",
@@ -139,6 +139,13 @@
    "visits": 34
   },
   {
+   "city": "Chicago",
+   "country": "United States",
+   "lat": 41.85,
+   "lng": -87.65,
+   "visits": 31
+  },
+  {
    "city": "Delhi",
    "country": "India",
    "lat": 28.652,
@@ -151,13 +158,6 @@
    "lat": 34.258,
    "lng": 108.929,
    "visits": 31
-  },
-  {
-   "city": "Chicago",
-   "country": "United States",
-   "lat": 41.85,
-   "lng": -87.65,
-   "visits": 30
   },
   {
    "city": "Chongqing",
@@ -293,6 +293,13 @@
    "visits": 18
   },
   {
+   "city": "Puteaux",
+   "country": "France",
+   "lat": 48.883,
+   "lng": 2.239,
+   "visits": 18
+  },
+  {
    "city": "Fuzhou",
    "country": "China",
    "lat": 26.061,
@@ -318,13 +325,6 @@
    "country": "China",
    "lat": 28.684,
    "lng": 115.853,
-   "visits": 16
-  },
-  {
-   "city": "Puteaux",
-   "country": "France",
-   "lat": 48.883,
-   "lng": 2.239,
    "visits": 16
   },
   {
@@ -503,6 +503,13 @@
    "visits": 9
   },
   {
+   "city": "Mobile",
+   "country": "United States",
+   "lat": 30.694,
+   "lng": -88.043,
+   "visits": 9
+  },
+  {
    "city": "Ann Arbor",
    "country": "United States",
    "lat": 42.278,
@@ -542,13 +549,6 @@
    "country": "United Kingdom",
    "lat": 51.509,
    "lng": -0.126,
-   "visits": 8
-  },
-  {
-   "city": "Mobile",
-   "country": "United States",
-   "lat": 30.694,
-   "lng": -88.043,
    "visits": 8
   },
   {
