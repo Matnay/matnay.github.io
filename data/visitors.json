@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "since": "2015-08-14",
- "total_visits": 5071,
+ "total_visits": 5085,
  "countries": 65,
- "unplaced_visits": 1603,
+ "unplaced_visits": 1607,
  "points": [
   {
    "city": "Atlanta",
@@ -17,7 +17,7 @@
    "country": "United States",
    "lat": 47.606,
    "lng": -122.332,
-   "visits": 207
+   "visits": 208
   },
   {
    "city": "Singapore",
@@ -143,7 +143,7 @@
    "country": "United States",
    "lat": 41.85,
    "lng": -87.65,
-   "visits": 31
+   "visits": 32
   },
   {
    "city": "Delhi",
@@ -279,6 +279,13 @@
    "visits": 19
   },
   {
+   "city": "Puteaux",
+   "country": "France",
+   "lat": 48.883,
+   "lng": 2.239,
+   "visits": 19
+  },
+  {
    "city": "Shenzhen",
    "country": "China",
    "lat": 22.546,
@@ -290,13 +297,6 @@
    "country": "United States",
    "lat": 41.14,
    "lng": -104.82,
-   "visits": 18
-  },
-  {
-   "city": "Puteaux",
-   "country": "France",
-   "lat": 48.883,
-   "lng": 2.239,
    "visits": 18
   },
   {
@@ -384,6 +384,13 @@
    "visits": 13
   },
   {
+   "city": "Waukesha",
+   "country": "United States",
+   "lat": 43.012,
+   "lng": -88.231,
+   "visits": 13
+  },
+  {
    "city": "Zhengzhou",
    "country": "China",
    "lat": 34.758,
@@ -402,6 +409,13 @@
    "country": "China",
    "lat": 26.583,
    "lng": 106.717,
+   "visits": 11
+  },
+  {
+   "city": "Mobile",
+   "country": "United States",
+   "lat": 30.694,
+   "lng": -88.043,
    "visits": 11
   },
   {
@@ -482,13 +496,6 @@
    "visits": 10
   },
   {
-   "city": "Waukesha",
-   "country": "United States",
-   "lat": 43.012,
-   "lng": -88.231,
-   "visits": 10
-  },
-  {
    "city": "Changchun",
    "country": "China",
    "lat": 43.88,
@@ -500,13 +507,6 @@
    "country": "United States",
    "lat": 37.548,
    "lng": -121.989,
-   "visits": 9
-  },
-  {
-   "city": "Mobile",
-   "country": "United States",
-   "lat": 30.694,
-   "lng": -88.043,
    "visits": 9
   },
   {
@@ -2680,6 +2680,13 @@
    "visits": 1
   },
   {
+   "city": "Mount Vernon",
+   "country": "United States",
+   "lat": 40.913,
+   "lng": -73.837,
+   "visits": 1
+  },
+  {
    "city": "Mysuru",
    "country": "India",
    "lat": 12.298,
@@ -3230,6 +3237,13 @@
    "country": "United States",
    "lat": 43.048,
    "lng": -76.147,
+   "visits": 1
+  },
+  {
+   "city": "Tallahassee",
+   "country": "United States",
+   "lat": 30.438,
+   "lng": -84.281,
    "visits": 1
   },
   {
